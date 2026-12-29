@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новый год с TEPLO · Убуд</title>
+<meta property="og:title" content="Новый год в замке TEPLO · Убуд">
+<meta property="og:description" content="Новогодняя ночь в стиле Гарри Поттера · 31 декабря · сбор в 17:00 · 25 мест · $77">
+<meta property="og:image" content="https://hanryy23.github.io/teplo-zemly-batur/newyear/cover.jpg">
+<meta property="og:url" content="https://hanryy23.github.io/teplo-zemly-batur/newyear/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hanryy23.github.io/teplo-zemly-batur/newyear/cover.jpg">
+<meta name="description" content="Новогодняя ночь в стиле Гарри Поттера · 31 декабря · Убуд · 25 мест · $77">
+<meta name="claude:search" content="Волшебное приглашение и программа новогодней встречи TEPLO на вилле в Убуде: вилла-замок с флагами TEPLO, волшебник с палочкой рисует искрами 2027, искры за пальцем и падающие звёзды. Внутри программа вечера, подробное меню праздничного стола, кинозал, утро на сёрфе, фото с прошлых встреч и бронь места. Похоже на сказочную новогоднюю открытку-приглашение с ночной темой.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F6EEDF;--card:#FFF9F0;--ink:#2B211B;--muted:#76675A;--gold:#B4842F;--deep:#18231E;--wine:#7A2E2A;--line:#E5D7C1}
+:root[data-theme=dark]{color-scheme:dark;--bg:#14110F;--card:#1E1916;--ink:#F3E9DA;--muted:#B3A391;--gold:#E1B45E;--deep:#0D1411;--wine:#D9877A;--line:#3A302A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;overflow-x:hidden;overscroll-behavior-x:none}
+html,body{max-width:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden;position:relative;transition:background .3s,color .3s}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding-left:18px;padding-right:18px}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.js .rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<style>
+#trail,#orbs{position:absolute;left:0;top:0;width:100%;pointer-events:none;overflow:hidden}
+#trail{z-index:2}#orbs{z-index:41}
+body > header,body > section,body > footer{position:relative;z-index:1}
+#trail .line{stroke:var(--gold);stroke-opacity:.45;stroke-width:1.4;fill:none;stroke-linecap:round}
+#trail .tail{stroke:url(#tg);stroke-width:2.6;fill:none;stroke-linecap:round;filter:drop-shadow(0 0 5px rgba(255,214,130,.95))}
+#orb{filter:drop-shadow(0 0 8px #FFD98A) drop-shadow(0 0 18px rgba(255,214,130,.55))}
+#orb .halo{animation:halo 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes halo{50%{transform:scale(1.4);opacity:.25}}
+.buy.lit{animation:lit 2s ease-in-out infinite}
+@keyframes lit{50%{box-shadow:0 0 0 5px rgba(225,180,94,.28),0 0 30px rgba(255,214,130,.75)}}
+</style>
+<svg id="trail" aria-hidden="true"><defs><linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E1B45E" stop-opacity="0"/><stop offset="1" stop-color="#FFF4D2"/></linearGradient></defs>
+<path class="line" id="tpath"/><path class="tail" id="ttail"/></svg>
+<svg id="orbs" aria-hidden="true"><defs><radialGradient id="og"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#FFE9B0"/><stop offset="1" stop-color="#E1B45E" stop-opacity="0"/></radialGradient></defs>
+<g id="orb"><circle class="halo" r="14" fill="url(#og)" opacity=".55"/><circle r="5" fill="url(#og)"/><circle r="2.2" fill="#fff"/></g></svg>
+
+
+<style>
+.hero{position:relative;background:radial-gradient(120% 90% at 70% 0%,#2A3B33 0%,var(--deep) 60%);color:#F6EEDF;overflow:hidden;padding:22px 0 0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font:700 13px Manrope;letter-spacing:.08em;color:#E1B45E}
+#theme{background:rgba(255,255,255,.08);color:#F6EEDF;border:1px solid rgba(255,255,255,.2);border-radius:22px;min-height:44px;padding:0 16px;font:500 14px Manrope;cursor:pointer}
+#theme:focus-visible{outline:2px solid #E1B45E;outline-offset:2px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;align-items:center;padding:18px 0 34px}
+.hero h1{font-size:clamp(40px,7vw,62px);color:#F6EEDF}
+.hero h1 em{color:#E1B45E;font-style:italic}
+.lead{font-size:17px;color:#D9CFC0;margin:14px 0 20px;max-width:32em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid rgba(225,180,94,.45);color:#F1DDB3;border-radius:20px;padding:6px 12px;font-size:14px}
+.tap{margin-top:16px;font-size:13px;color:#9FB2A6}
+.art{width:100%;height:auto;display:block}
+.tw{animation:tw 3s ease-in-out infinite}.tw:nth-child(2n){animation-delay:1.1s}.tw:nth-child(3n){animation-delay:2s}
+@keyframes tw{50%{opacity:.2}}
+.fl{animation:fl 5s ease-in-out infinite}.fl2{animation:fl 6s ease-in-out infinite 1.4s}.fl3{animation:fl 5.5s ease-in-out infinite 2.6s}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.win{animation:flick 4s ease-in-out infinite}.win:nth-of-type(2n){animation-delay:1.7s}
+@keyframes flick{40%{opacity:.75}60%{opacity:1}}
+.flag{transform-box:fill-box;transform-origin:left center;animation:wave 2.4s ease-in-out infinite}
+@keyframes wave{50%{transform:skewY(-6deg) scaleX(.94)}}
+.arm{transform-box:fill-box;transform-origin:0% 100%;animation:cast 3.6s ease-in-out infinite}
+@keyframes cast{0%,100%{transform:rotate(8deg)}30%{transform:rotate(-14deg)}45%{transform:rotate(-6deg)}}
+.spell{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 3.6s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:420;opacity:0}15%{opacity:1}55%{stroke-dashoffset:0;opacity:1}85%{opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.yr{animation:yr 3.6s ease-in-out infinite}
+@keyframes yr{0%,40%{opacity:0;transform:scale(.8)}60%,88%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.yr{transform-box:fill-box;transform-origin:center}
+.tip{animation:tip 3.6s ease-in-out infinite}
+@keyframes tip{30%,50%{r:9;opacity:1}0%,100%{r:4;opacity:.7}}
+.broom{animation:fly 14s linear infinite}
+.broom .cape{transform-box:fill-box;transform-origin:right top;animation:cape .5s ease-in-out infinite}
+@keyframes cape{50%{transform:skewX(-14deg) scaleX(1.15)}}
+@keyframes fly{0%{transform:translate(470px,120px)}35%{transform:translate(-90px,40px)}100%{transform:translate(-90px,40px)}}
+.shoot{animation:shoot 7s linear infinite}
+@keyframes shoot{0%,78%{transform:translate(0,0);opacity:0}80%{opacity:1}92%{transform:translate(-220px,110px);opacity:0}100%{opacity:0}}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.art{max-width:460px;margin:0 auto}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="top"><span class="brand">TEPLO · BALI</span><button id="theme" type="button" aria-label="Переключить тему">Ночная тема</button></div>
+    <div class="hgrid">
+      <div>
+        <h1>Новый год<br>в замке <em>TEPLO</em></h1>
+        <p class="lead">31 декабря наша вилла в Убуде превращается в волшебный замок. Встречаем 2027 тёплым кругом, в духе мира Гарри Поттера: новый сезон уже вышел, а рождественская магия с нами.</p>
+        <div class="chips"><span class="chip">31.12 · сбор с 17:00</span><span class="chip">Убуд, Бали</span><span class="chip">25 мест</span><span class="chip">$77</span></div>
+        <p class="tap">✦ Проведите пальцем по экрану — здесь всё искрится</p>
+      </div>
+      <svg class="art" viewBox="0 0 440 420" role="img" aria-label="Вилла-замок с флагами TEPLO, пальмы, летящие свечи и волшебник с палочкой, который рисует искрами 2027">
+        <defs>
+          <radialGradient id="moon"><stop offset="0" stop-color="#FFF6DC"/><stop offset="1" stop-color="#E1B45E"/></radialGradient>
+          <radialGradient id="glow"><stop offset="0" stop-color="#FFD27A" stop-opacity=".95"/><stop offset="1" stop-color="#FFD27A" stop-opacity="0"/></radialGradient>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A42"/><stop offset="1" stop-color="#25322B"/></linearGradient>
+          <linearGradient id="spellg" x1="0" x2="1"><stop offset="0" stop-color="#FFF1C2"/><stop offset="1" stop-color="#E1B45E"/></linearGradient>
+        </defs>
+        <g fill="#F6EEDF">
+          <circle class="tw" cx="30" cy="34" r="1.8"/><circle class="tw" cx="96" cy="18" r="1.4"/><circle class="tw" cx="168" cy="44" r="2"/>
+          <circle class="tw" cx="246" cy="16" r="1.5"/><circle class="tw" cx="410" cy="40" r="1.8"/><circle class="tw" cx="58" cy="96" r="1.3"/>
+          <circle class="tw" cx="402" cy="128" r="1.6"/><circle class="tw" cx="214" cy="92" r="1.2"/><circle class="tw" cx="128" cy="70" r="1.1"/>
+        </g>
+        <line class="shoot" x1="420" y1="20" x2="440" y2="10" stroke="#FFF6DC" stroke-width="2" stroke-linecap="round"/>
+        <g class="broom" aria-hidden="true"><g transform="rotate(-12)">
+          <path d="M14 -2c-2 8 4 12 10 12l6-10z" fill="#3A2F6B" class="cape"/>
+          <path d="M-6 0h52" stroke="#C9A06A" stroke-width="3" stroke-linecap="round"/><path d="M44-6l18-4v20l-18-4z" fill="#B4842F"/><path d="M48-4l12-3M48 0h14M48 4l12 3" stroke="#7A5A2A" stroke-width="1"/>
+          <path d="M16 0c0-8 4-14 10-14s8 6 7 14z" fill="#2A2350"/>
+          <circle cx="24" cy="-17" r="5" fill="#E9C9A6"/>
+          <path d="M17-19l12-1-9-16z" fill="#2A2350"/><path d="M16-19.5h14" stroke="#E1B45E" stroke-width="1.6"/>
+          <path d="M22 -2l-4 8M28 -2l4 7" stroke="#2A2350" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M30-8l10-6" stroke="#2A2350" stroke-width="2.4" stroke-linecap="round"/><path d="M40-14l8-4" stroke="#8A6A43" stroke-width="1.6" stroke-linecap="round"/><circle cx="48" cy="-18" r="2.4" fill="#FFF1C2"/>
+        </g></g>
+        <circle cx="352" cy="70" r="32" fill="url(#moon)"/>
+        <circle cx="352" cy="70" r="60" fill="url(#glow)" opacity=".25"/>
+
+        <g class="fl"><rect x="70" y="120" width="9" height="30" rx="2" fill="#F6EEDF"/><circle cx="74.5" cy="114" r="13" fill="url(#glow)"/><path d="M74.5 106c4 5 4 9 0 12-4-3-4-7 0-12z" fill="#FFC85A"/></g>
+        <g class="fl2"><rect x="128" y="88" width="9" height="30" rx="2" fill="#F6EEDF"/><circle cx="132.5" cy="82" r="13" fill="url(#glow)"/><path d="M132.5 74c4 5 4 9 0 12-4-3-4-7 0-12z" fill="#FFC85A"/></g>
+        <g class="fl3"><rect x="392" y="170" width="9" height="30" rx="2" fill="#F6EEDF"/><circle cx="396.5" cy="164" r="13" fill="url(#glow)"/><path d="M396.5 156c4 5 4 9 0 12-4-3-4-7 0-12z" fill="#FFC85A"/></g>
+
+        <!-- палмы -->
+        <path d="M44 372c-4-50 2-96 16-128" stroke="#4E3F31" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <g fill="#2F5A45"><path d="M60 244c-26-8-52 2-66 20 22-6 44-8 66-20z"/><path d="M60 244c-8-24-32-34-54-32 18 10 36 18 54 32z"/><path d="M60 244c8-26 32-36 54-34-18 12-34 20-54 34z"/><path d="M60 244c26-4 50 8 62 28-22-8-42-12-62-28z"/></g>
+        <path d="M410 372c4-44-2-84-14-112" stroke="#4E3F31" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <g fill="#2F5A45"><path d="M396 260c-24-6-48 4-60 22 20-6 40-8 60-22z"/><path d="M396 260c-6-22-28-32-48-30 16 10 32 16 48 30z"/><path d="M396 260c8-24 30-32 50-30-16 10-32 18-50 30z"/></g>
+        <g fill="#FFD27A"><circle class="tw" cx="30" cy="254" r="2.6"/><circle class="tw" cx="88" cy="238" r="2.6"/><circle class="tw" cx="356" cy="272" r="2.6"/><circle class="tw" cx="430" cy="246" r="2.6"/></g>
+
+        <!-- вилла-замок -->
+        <g>
+          <rect x="110" y="250" width="220" height="122" fill="url(#wall)"/>
+          <path d="M98 254l122-46 122 46z" fill="#5A4632"/>
+          <path d="M98 254l122-46 122 46" stroke="#E1B45E" stroke-width="1.5" fill="none" stroke-dasharray="2 7"/>
+          <rect x="92" y="196" width="44" height="176" fill="#2E3D35"/>
+          <path d="M86 198l28-56 28 56z" fill="#7A2E2A"/>
+          <rect x="304" y="196" width="44" height="176" fill="#2E3D35"/>
+          <path d="M298 198l28-56 28 56z" fill="#7A2E2A"/>
+          <line x1="114" y1="142" x2="114" y2="114" stroke="#C9B38A" stroke-width="2"/>
+          <path class="flag" d="M114 114h30l-8 7 8 7h-30z" fill="#E1B45E"/>
+          <line x1="326" y1="142" x2="326" y2="114" stroke="#C9B38A" stroke-width="2"/>
+          <path class="flag" d="M326 114h30l-8 7 8 7h-30z" fill="#E1B45E"/>
+          <g fill="#FFCF6E">
+            <rect class="win" x="106" y="222" width="16" height="22" rx="8"/><rect class="win" x="106" y="276" width="16" height="22" rx="8"/>
+            <rect class="win" x="318" y="222" width="16" height="22" rx="8"/><rect class="win" x="318" y="276" width="16" height="22" rx="8"/>
+            <rect class="win" x="150" y="276" width="22" height="30" rx="11"/><rect class="win" x="268" y="276" width="22" height="30" rx="11"/>
+          </g>
+          <path d="M196 372v-46a24 24 0 0 1 48 0v46z" fill="#16201B"/>
+          <path d="M196 372v-46a24 24 0 0 1 48 0v46" stroke="#E1B45E" stroke-width="1.5" fill="none"/>
+          <rect x="166" y="234" width="108" height="26" rx="4" fill="#7A2E2A"/>
+          <text x="220" y="253" text-anchor="middle" fill="#F6EEDF" font-family="Cormorant Garamond, Georgia, serif" font-weight="700" font-size="17" letter-spacing="3">TEPLO</text>
+          <path d="M110 316c30 10 60 10 90 0M240 316c30 10 60 10 90 0" stroke="#FFD27A" stroke-width="1.2" fill="none" stroke-dasharray="1 6" stroke-linecap="round"/>
+        </g>
+
+        <!-- волшебник на крыше -->
+        <g transform="translate(206 150)">
+          <path d="M2 58c2-22 6-34 12-40 6 6 10 18 12 40z" fill="#2A2350"/>
+          <circle cx="14" cy="14" r="7" fill="#E9C9A6"/>
+          <path d="M2 12l12-30 12 30z" fill="#2A2350"/>
+          <path d="M3 12h22" stroke="#E1B45E" stroke-width="2"/>
+          <circle cx="15" cy="-6" r="1.6" fill="#E1B45E"/>
+          <path d="M8 22c0 10 12 10 12 0" fill="#EDE3D3"/>
+          <g class="arm"><path d="M22 28l14-14" stroke="#2A2350" stroke-width="5" stroke-linecap="round"/><path d="M36 14l14-14" stroke="#8A6A43" stroke-width="2.4" stroke-linecap="round"/></g>
+        </g>
+        <circle class="tip" cx="256" cy="150" r="5" fill="#FFF1C2"/>
+        <path class="spell" d="M256 150c20-30 40-40 60-36s30 18 20 28-26-2-14-14 36-12 46 4" stroke="url(#spellg)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <text class="yr" x="300" y="208" text-anchor="middle" fill="#FFE7A6" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="600" font-size="30">2027</text>
+
+        <path d="M0 372h440v48H0z" fill="#101814"/>
+        <path d="M20 372h400" stroke="#E1B45E" stroke-width="1.2" stroke-dasharray="2 10"/>
+        <g><rect x="146" y="350" width="26" height="22" rx="3" fill="#7A2E2A"/><path d="M146 361h26M159 350v22" stroke="#E1B45E" stroke-width="2"/><rect x="176" y="356" width="18" height="16" rx="3" fill="#B4842F"/></g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.fact{padding:20px 14px;border-right:1px solid var(--line)}
+.fact:last-child{border-right:0}
+.fact b{display:block;font:600 30px "Cormorant Garamond",serif;color:var(--gold)}
+.fact span{color:var(--muted);font-size:14px}
+@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(2){border-right:0}.fact:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+</style>
+<section class="wrap facts rv" aria-label="Коротко">
+  <div class="fact"><b>17:00</b><span>общий сбор и закат на крыше</span></div>
+  <div class="fact"><b>~2:00</b><span>расходимся, чтобы успеть поспать</span></div>
+  <div class="fact"><b>25</b><span>мест, тёплый круг своих</span></div>
+  <div class="fact"><b>$77</b><span>вход: стол, музыка, программа</span></div>
+</section>
+
+
+<style>
+.cd{padding-top:30px;text-align:center}
+.cd h3{font-size:26px;color:var(--muted);font-style:italic;font-weight:500;margin-bottom:12px}
+.cdg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:520px;margin:0 auto}
+.cdg div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 4px;position:relative;overflow:hidden}
+.cdg b{display:block;font:600 clamp(32px,8vw,44px)/1 "Cormorant Garamond",serif;color:var(--wine)}
+.cdg span{font-size:13px;color:var(--muted)}
+.cdg div::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(255,226,150,.35) 50%,transparent 60%);transform:translateX(-100%);animation:shine 4s ease-in-out infinite}
+.cdg div:nth-child(2)::after{animation-delay:.3s}.cdg div:nth-child(3)::after{animation-delay:.6s}.cdg div:nth-child(4)::after{animation-delay:.9s}
+@keyframes shine{30%,100%{transform:translateX(100%)}}
+</style>
+<section class="wrap cd rv" id="countdown" aria-label="Обратный отсчёт">
+  <h3>До начала волшебства</h3>
+  <div class="cdg" id="cdg"><div><b id="cdd">–</b><span>дней</span></div><div><b id="cdh">–</b><span>часов</span></div><div><b id="cdm">–</b><span>минут</span></div><div><b id="cds">–</b><span>секунд</span></div></div>
+</section>
+<style>
+.ph{margin:0;position:relative;border-radius:20px;overflow:hidden;background:var(--line)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(20,14,10,.78));color:#F6EEDF;font:italic 600 19px/1.2 "Cormorant Garamond",serif}
+.ph.wide{aspect-ratio:4/3;margin:0 0 24px}
+.prow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 24px}
+.prow .ph{aspect-ratio:3/4}
+.prow.land{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.prow.land .ph{aspect-ratio:auto;height:340px}
+@media(min-width:800px){.ph.wide{aspect-ratio:16/9}}
+@media(max-width:600px){.prow.land{grid-template-columns:1fr}.prow.land .ph{height:260px}}
+.dress{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:16px;align-items:stretch}
+.dress .ph{min-height:320px}
+@media(max-width:760px){.dress{grid-template-columns:1fr}.dress .ph{height:420px}}
+</style>
+<style>
+section.block{padding-top:48px;padding-bottom:6px}
+section.block h2{font-size:clamp(32px,5vw,46px);margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 22px;max-width:40em}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--gold)}
+.tl li{position:relative;padding:0 0 22px 24px}
+.tl li::before{content:"✦";position:absolute;left:-9px;top:2px;width:16px;height:16px;line-height:16px;text-align:center;font-size:12px;color:var(--gold);background:var(--bg)}
+.tl .t{font-weight:700;color:var(--wine);font-size:15px}
+.tl h3{font-size:25px;margin:2px 0 4px}
+.tl p{margin:0;color:var(--muted)}
+</style>
+<section class="wrap block" id="program">
+  <h2 class="rv">Как пройдёт вечер</h2>
+  <p class="sub rv">Без спешки и без ночного марафона: уютно, вкусно, с музыкой и смыслом.</p>
+  <figure class="ph wide rv"><img src="img/hall.jpg" alt="Большой зал виллы с видом на рисовые поля, гости сидят кругом" loading="lazy"><figcaption>Большой зал замка с видом на рисовые поля</figcaption></figure>
+  <ol class="tl">
+    <li class="rv"><div class="t">С утра</div><h3>Варим зелья и готовим стол</h3><p>Начинаем готовить с утра. Хотите помочь на кухне — приезжайте в течение дня, будет весело.</p></li>
+    <li class="rv"><div class="t">17:00</div><h3>Сбор и закат на крыше</h3><p>Потихоньку подъезжаем и встречаем последний закат 2026 года на крыше под ханг Энди.</p>
+      <figure class="ph wide" style="margin:14px 0 0"><img src="img/roof.jpg" alt="Гости на крыше виллы на закате над рисовыми полями, горят свечи" loading="lazy"><figcaption>Наша крыша на закате</figcaption></figure></li>
+    <li class="rv"><div class="t">После заката</div><h3>Большой зал замка</h3><p>Плавно переходим в зал: общий стол, сливочное пиво и тёплый свет гирлянд.</p></li>
+    <li class="rv"><div class="t">Вечер</div><h3>Кинозал у проектора</h3><p>Смотрим первые серии нового «Гарри Поттера», а по желанию и любимые старые фильмы.</p>
+      <figure class="ph wide" data-p="pcin" style="margin:14px 0 0"><img style="object-position:50% 50%;transform-origin:50% 50%" src="img/table3.jpg" alt="Фильм на большом экране проектора в тёмной комнате" loading="lazy"><figcaption>Наш кинозал</figcaption></figure></li>
+    <li class="rv"><div class="t">Ближе к полуночи</div><h3>Отпускаем старое, загадываем новое</h3><p>Практика отпускания уходящего года и написание желаний, короткая медитация и сонастройка. Живая музыка на ханге.</p></li>
+  </ol>
+  <div class="prow land rv">
+    <figure class="ph"><img src="img/circle.jpg" alt="Живая музыка на гитаре в кругу гостей" loading="lazy"><figcaption>Живая музыка и тёплый круг</figcaption></figure>
+    <figure class="ph"><img style="object-position:0% 74%;transform-origin:0% 74%;transform:scale(1.3)" src="img/tea.jpg" alt="Чайная церемония за деревянным столом" loading="lazy"><figcaption>Чай и разговоры по душам</figcaption></figure>
+  </div>
+  <div class="prow rv">
+    <figure class="ph"><img src="img/hang.jpg" alt="Руки играют на ханге в лучах солнца" loading="lazy"><figcaption>Ханг Энди</figcaption></figure>
+    <figure class="ph"><img src="img/teapour.jpg" alt="Горячий чай льётся из чайника, поднимается пар" loading="lazy"><figcaption>Тёплые зелья весь вечер</figcaption></figure>
+  </div>
+  <ol class="tl">
+    <li class="rv"><div class="t">00:00</div><h3>Встречаем 2027</h3><p>Открываем подарочки под ёлкой и загадываем первые желания года.</p></li>
+    <li class="rv"><div class="t">~2:00</div><h3>Тихо расходимся</h3><p>Немного поспать перед рассветом: впереди первое утро года.</p></li>
+  </ol>
+</section>
+
+<style>
+.course{margin-bottom:22px}
+.course h3{font-size:28px;color:var(--gold);margin:0 0 10px}
+.dishes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dish{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;transition:transform .3s,box-shadow .3s}
+.dish:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(180,132,47,.15)}
+.dish b{display:block;font:600 21px/1.15 "Cormorant Garamond",serif;margin-bottom:4px}
+.dish p{margin:0;color:var(--muted);font-size:15px}
+.note{font-size:14px;color:var(--muted);margin-top:6px}
+@media(max-width:700px){.dishes{grid-template-columns:1fr}}
+</style>
+
+<style>
+.ng{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.nt{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 14px;transition:transform .35s,box-shadow .35s;cursor:default}
+.nt:hover,.nt:active{transform:translateY(-4px) rotate(-1deg);box-shadow:0 12px 26px rgba(180,132,47,.18)}
+.nt i{display:block;width:46px;height:46px;color:var(--gold);margin-bottom:6px}
+.nt i svg{width:100%;height:100%}
+.nt:hover i svg,.nt:active i svg{animation:wob .8s ease-in-out}
+@keyframes wob{30%{transform:rotate(-10deg) scale(1.1)}60%{transform:rotate(8deg)}}
+.nt b{display:block;font:600 44px/1 "Cormorant Garamond",serif;color:var(--wine)}
+.nt span{color:var(--muted);font-size:14px}
+@media(max-width:700px){.ng{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="wrap block" id="numbers">
+  <h2 class="rv">Вечер в цифрах</h2>
+  <p class="sub rv">Немного волшебной статистики этой ночи.</p>
+  <div class="ng rv"><div class="nt"><i><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16h8v24h-8z"/><path d="M24 4c3 4 3 7 0 9-3-2-3-5 0-9z" fill="currentColor" fill-opacity=".25"/><path d="M14 40h20"/></svg></i><b data-n="25" data-s="">0</b><span>мест у тёплого огня</span></div><div class="nt"><i><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="16"/><path d="M24 14v10l7 5"/><path d="M38 8l2-3M10 8 8 5"/></svg></i><b data-n="9" data-s=" ч">0 ч</b><span>магии: с заката до 2:00</span></div><div class="nt"><i><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 24h24l-3 16H15z"/><path d="M12 24c-2-9 6-14 12-12 6-2 14 3 12 12"/><path d="M19 24l2 16M29 24l-2 16"/></svg></i><b data-n="3" data-s="">0</b><span>вида кексов из духовки</span></div><div class="nt"><i><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 22h32c0 10-7 16-16 16S8 32 8 22z"/><path d="M6 22h36"/><path d="M18 16c-2-3 2-5 0-8M26 16c-2-3 2-5 0-8M34 16c-2-3 2-5 0-8"/></svg></i><b data-n="1" data-s="">0</b><span>огромная кастрюля тыквенного супа</span></div><div class="nt"><i><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 18h20v20a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z"/><path d="M32 22h4a4 4 0 0 1 0 8h-4"/><path d="M11 18c0-5 4-7 7-5 2-3 7-3 9 0 3-2 7 0 6 5"/></svg></i><b data-n="5" data-s=" л">0 л</b><span>сливочного пива, без градусов</span></div><div class="nt"><i><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 30a12 12 0 0 1 24 0"/><path d="M24 10v4M10 16l3 3M38 16l-3 3"/><path d="M4 34c4-3 8-3 12 0s8 3 12 0 8-3 12 0"/><path d="M8 40c4-3 8-3 12 0s8 3 12 0"/></svg></i><b data-n="1" data-s="">0</b><span>первый рассвет года в океане</span></div></div>
+</section>
+<section class="wrap block" id="table">
+  <h2 class="rv">Праздничный стол</h2>
+  <p class="sub rv">Готовит шеф Иван. Большой общий тёплый стол, за которым хочется сидеть долго.</p>
+<style>
+.feast{margin:4px 0 26px}
+.feast svg{width:100%;height:auto;display:block;border-radius:18px;box-shadow:0 10px 30px rgba(40,20,10,.25)}
+.ti{cursor:pointer;transition:opacity .3s,filter .3s;outline:none;transform-box:fill-box;transform-origin:center}
+.ti:focus-visible{filter:drop-shadow(0 0 6px #E1B45E)}
+.feast.sel .ti{opacity:.78}
+.feast.sel .ti.on{opacity:1;filter:drop-shadow(0 0 9px rgba(255,214,130,.95))}
+.ti.on{animation:pop .45s ease-out}
+@keyframes pop{40%{transform:scale(1.07)}}
+.steam path{animation:stm 2.4s ease-in-out infinite;opacity:0}
+.steam path:nth-child(2){animation-delay:.8s}.steam path:nth-child(3){animation-delay:1.6s}
+@keyframes stm{0%{opacity:0;transform:translateY(6px)}40%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+.fl1{animation:flk 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+@keyframes flk{50%{transform:scaleY(.8) scaleX(1.1)}}
+.fcan{animation:fcan 4s ease-in-out infinite}.fcan:nth-of-type(2n){animation-delay:1.3s}@keyframes fcan{50%{transform:translateY(-4px)}}
+.star{animation:tw 2.2s ease-in-out infinite}
+.ftip{margin:10px 0 0;min-height:58px;display:flex;flex-direction:column;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 14px;text-align:center}
+.ftip b{display:block;font:600 20px/1.15 "Cormorant Garamond",serif;color:var(--wine)}
+.ftip span{color:var(--muted);font-size:14px}
+</style>
+  <div class="feast rv" id="feast">
+    <svg viewBox="0 0 640 250" role="group" aria-label="Праздничный стол в большом зале замка: нажмите на блюдо, чтобы узнать, что это">
+      <defs>
+        <linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7EEDC"/><stop offset="1" stop-color="#EADBC0"/></linearGradient>
+        <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3h6M3 0v6" stroke="#E2D2B4" stroke-width=".5" opacity=".28"/></pattern>
+        <linearGradient id="run" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E2522"/><stop offset=".5" stop-color="#8E3530"/><stop offset="1" stop-color="#6E2522"/></linearGradient>
+        <radialGradient id="pl" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#FFF8E6"/><stop offset=".8" stop-color="#F2D58A"/><stop offset=".92" stop-color="#D4A24A"/><stop offset="1" stop-color="#8A5E22"/></radialGradient>
+        <linearGradient id="salm" x1="0" x2="1"><stop offset="0" stop-color="#F7A285"/><stop offset="1" stop-color="#E8735A"/></linearGradient>
+        <radialGradient id="lem"><stop offset="0" stop-color="#FFF6A0"/><stop offset="1" stop-color="#F2D23A"/></radialGradient>
+        <linearGradient id="board" x1="0" x2="1"><stop offset="0" stop-color="#8A5A30"/><stop offset=".5" stop-color="#A9743F"/><stop offset="1" stop-color="#8A5A30"/></linearGradient>
+        <radialGradient id="iron" cx="40%" cy="30%" r="70%"><stop offset="0" stop-color="#7A7A7A"/><stop offset="1" stop-color="#2E2E2E"/></radialGradient>
+        <radialGradient id="soupg" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#F7A64C"/><stop offset="1" stop-color="#D96E1F"/></radialGradient>
+        <linearGradient id="beetg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B5274A"/><stop offset="1" stop-color="#6E1230"/></linearGradient>
+        <linearGradient id="tray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D8B27A"/><stop offset="1" stop-color="#B88A52"/></linearGradient>
+        <radialGradient id="cup"><stop offset="0" stop-color="#C98A4A"/><stop offset="1" stop-color="#8A5428"/></radialGradient>
+        <radialGradient id="oliv"><stop offset="0" stop-color="#F7EBB8"/><stop offset="1" stop-color="#E9D48A"/></radialGradient>
+        <radialGradient id="hum"><stop offset="0" stop-color="#F2E2B8"/><stop offset="1" stop-color="#D9BE84"/></radialGradient>
+        <radialGradient id="teag" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#8AB49A"/><stop offset="1" stop-color="#3E6A52"/></radialGradient>
+        <linearGradient id="pumpg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7A64C"/><stop offset="1" stop-color="#C8561A"/></linearGradient>
+        <radialGradient id="ice" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F2E6C8"/></radialGradient>
+        <linearGradient id="beerg" x1="0" x2="1"><stop offset="0" stop-color="#E9B562"/><stop offset=".5" stop-color="#F7CC7A"/><stop offset="1" stop-color="#C98A3A"/></linearGradient>
+        <radialGradient id="mand" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#FFB24A"/><stop offset="1" stop-color="#E06A12"/></radialGradient>
+        <linearGradient id="wax" x1="0" x2="1"><stop offset="0" stop-color="#EDE2CC"/><stop offset=".5" stop-color="#FFFAF0"/><stop offset="1" stop-color="#E2D4B8"/></linearGradient>
+        <radialGradient id="tglow"><stop offset="0" stop-color="#FFD27A" stop-opacity=".75"/><stop offset="1" stop-color="#FFD27A" stop-opacity="0"/></radialGradient>
+      <linearGradient id="hall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140E0B"/><stop offset="1" stop-color="#2A1A12"/></linearGradient>
+<linearGradient id="mah" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A2E18"/><stop offset=".5" stop-color="#6E3A1E"/><stop offset="1" stop-color="#4A2512"/></linearGradient>
+<linearGradient id="velv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E0E14"/><stop offset=".5" stop-color="#9A1C24"/><stop offset="1" stop-color="#5E0E14"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE7A6"/><stop offset=".5" stop-color="#D4A24A"/><stop offset="1" stop-color="#8A5E22"/></linearGradient>
+<linearGradient id="fir" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F6A44"/><stop offset="1" stop-color="#173A26"/></linearGradient>
+<radialGradient id="bR" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#FF8A80"/><stop offset="1" stop-color="#8E0E16"/></radialGradient>
+<radialGradient id="bG" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#FFF1C2"/><stop offset="1" stop-color="#A8771E"/></radialGradient>
+<pattern id="emb" width="18" height="14" patternUnits="userSpaceOnUse"><path d="M9 1l6 6-6 6-6-6z" fill="none" stroke="#E1B45E" stroke-width=".9" opacity=".55"/></pattern></defs>
+      <rect width="640" height="250" fill="url(#hall)"/>
+      <g fill="#FFE7A6" opacity=".7"><circle cx="40" cy="30" r="1.2"/><circle cx="130" cy="22" r="1"/><circle cx="330" cy="18" r="1.3"/><circle cx="430" cy="28" r="1"/><circle cx="610" cy="24" r="1.2"/></g>
+      <g class="fcan" transform="translate(90 26)"><circle cy="-8" r="10" fill="url(#tglow)"/><rect x="-2.6" y="-4" width="5.2" height="14" rx="1.4" fill="url(#wax)"/><ellipse class="fl1" cy="-8" rx="2.2" ry="4" fill="#FFC85A"/></g><g class="fcan" transform="translate(170 22)"><circle cy="-8" r="10" fill="url(#tglow)"/><rect x="-2.6" y="-4" width="5.2" height="14" rx="1.4" fill="url(#wax)"/><ellipse class="fl1" cy="-8" rx="2.2" ry="4" fill="#FFC85A"/></g><g class="fcan" transform="translate(250 28)"><circle cy="-8" r="10" fill="url(#tglow)"/><rect x="-2.6" y="-4" width="5.2" height="14" rx="1.4" fill="url(#wax)"/><ellipse class="fl1" cy="-8" rx="2.2" ry="4" fill="#FFC85A"/></g><g class="fcan" transform="translate(390 24)"><circle cy="-8" r="10" fill="url(#tglow)"/><rect x="-2.6" y="-4" width="5.2" height="14" rx="1.4" fill="url(#wax)"/><ellipse class="fl1" cy="-8" rx="2.2" ry="4" fill="#FFC85A"/></g><g class="fcan" transform="translate(470 28)"><circle cy="-8" r="10" fill="url(#tglow)"/><rect x="-2.6" y="-4" width="5.2" height="14" rx="1.4" fill="url(#wax)"/><ellipse class="fl1" cy="-8" rx="2.2" ry="4" fill="#FFC85A"/></g><g class="fcan" transform="translate(550 23)"><circle cy="-8" r="10" fill="url(#tglow)"/><rect x="-2.6" y="-4" width="5.2" height="14" rx="1.4" fill="url(#wax)"/><ellipse class="fl1" cy="-8" rx="2.2" ry="4" fill="#FFC85A"/></g>
+      <rect x="44" y="34" width="552" height="212" rx="16" fill="url(#mah)" stroke="url(#gold)" stroke-width="2.5"/>
+      <g stroke="#3E1E0E" stroke-width="1" opacity=".45" fill="none"><path d="M50 70c120 6 300-6 540 2M50 170c160-8 340 8 540-2M50 214c200 6 360-4 540 4"/></g>
+      <rect x="44" y="100" width="552" height="42" fill="url(#velv)"/><rect x="44" y="100" width="552" height="42" fill="url(#emb)"/>
+      <path d="M44 103h552M44 139h552" stroke="#E1B45E" stroke-width="1.6"/>
+      <g transform="translate(212 132)"><ellipse cy="16" rx="14" ry="4" fill="#000" opacity=".3"/><path d="M-3 16h6l-1-18h-4z" fill="url(#gold)"/><path d="M-18-2q18 10 36 0" stroke="url(#gold)" stroke-width="3" fill="none"/><g transform="translate(-18 -16)"><circle cy="-10" r="12" fill="url(#tglow)"/><rect x="-3" y="-2" width="6" height="14" rx="1.5" fill="url(#wax)"/><ellipse class="fl1" cy="-7" rx="2.6" ry="4.6" fill="#FFC85A"/></g><g transform="translate(0 -12)"><circle cy="-10" r="12" fill="url(#tglow)"/><rect x="-3" y="-2" width="6" height="14" rx="1.5" fill="url(#wax)"/><ellipse class="fl1" cy="-7" rx="2.6" ry="4.6" fill="#FFC85A"/></g><g transform="translate(18 -16)"><circle cy="-10" r="12" fill="url(#tglow)"/><rect x="-3" y="-2" width="6" height="14" rx="1.5" fill="url(#wax)"/><ellipse class="fl1" cy="-7" rx="2.6" ry="4.6" fill="#FFC85A"/></g></g><g transform="translate(428 132)"><ellipse cy="16" rx="14" ry="4" fill="#000" opacity=".3"/><path d="M-3 16h6l-1-18h-4z" fill="url(#gold)"/><path d="M-18-2q18 10 36 0" stroke="url(#gold)" stroke-width="3" fill="none"/><g transform="translate(-18 -16)"><circle cy="-10" r="12" fill="url(#tglow)"/><rect x="-3" y="-2" width="6" height="14" rx="1.5" fill="url(#wax)"/><ellipse class="fl1" cy="-7" rx="2.6" ry="4.6" fill="#FFC85A"/></g><g transform="translate(0 -12)"><circle cy="-10" r="12" fill="url(#tglow)"/><rect x="-3" y="-2" width="6" height="14" rx="1.5" fill="url(#wax)"/><ellipse class="fl1" cy="-7" rx="2.6" ry="4.6" fill="#FFC85A"/></g><g transform="translate(18 -16)"><circle cy="-10" r="12" fill="url(#tglow)"/><rect x="-3" y="-2" width="6" height="14" rx="1.5" fill="url(#wax)"/><ellipse class="fl1" cy="-7" rx="2.6" ry="4.6" fill="#FFC85A"/></g></g><g transform="translate(170 128)"><ellipse cy="10" rx="9" ry="3" fill="#000" opacity=".3"/><path d="M-8-12h16c0 10-4 14-8 14s-8-4-8-14z" fill="url(#gold)"/><path d="M-1 2h2v6h-2z" fill="#B8862E"/><ellipse cy="9" rx="6" ry="2" fill="url(#gold)"/><ellipse cy="-12" rx="8" ry="2.4" fill="#7A1418"/></g><g transform="translate(470 128)"><ellipse cy="10" rx="9" ry="3" fill="#000" opacity=".3"/><path d="M-8-12h16c0 10-4 14-8 14s-8-4-8-14z" fill="url(#gold)"/><path d="M-1 2h2v6h-2z" fill="#B8862E"/><ellipse cy="9" rx="6" ry="2" fill="url(#gold)"/><ellipse cy="-12" rx="8" ry="2.4" fill="#7A1418"/></g><g transform="translate(64 128)"><ellipse cy="10" rx="9" ry="3" fill="#000" opacity=".3"/><path d="M-8-12h16c0 10-4 14-8 14s-8-4-8-14z" fill="url(#gold)"/><path d="M-1 2h2v6h-2z" fill="#B8862E"/><ellipse cy="9" rx="6" ry="2" fill="url(#gold)"/><ellipse cy="-12" rx="8" ry="2.4" fill="#7A1418"/></g><g transform="translate(576 128)"><ellipse cy="10" rx="9" ry="3" fill="#000" opacity=".3"/><path d="M-8-12h16c0 10-4 14-8 14s-8-4-8-14z" fill="url(#gold)"/><path d="M-1 2h2v6h-2z" fill="#B8862E"/><ellipse cy="9" rx="6" ry="2" fill="url(#gold)"/><ellipse cy="-12" rx="8" ry="2.4" fill="#7A1418"/></g><g transform="translate(262 214)"><circle r="5" fill="url(#bG)"/><rect x="-1.6" y="-7" width="3.2" height="3" fill="#D4A24A"/><circle cx="-1.8" cy="-1.8" r="1.4" fill="#fff" opacity=".5"/></g><g transform="translate(372 214)"><circle r="5" fill="url(#bR)"/><rect x="-1.6" y="-7" width="3.2" height="3" fill="#D4A24A"/><circle cx="-1.8" cy="-1.8" r="1.4" fill="#fff" opacity=".5"/></g><g transform="translate(168 226)"><circle r="4" fill="url(#bR)"/><rect x="-1.6" y="-6" width="3.2" height="3" fill="#D4A24A"/><circle cx="-1.4" cy="-1.4" r="1.1" fill="#fff" opacity=".5"/></g><g transform="translate(476 226)"><circle r="4" fill="url(#bG)"/><rect x="-1.6" y="-6" width="3.2" height="3" fill="#D4A24A"/><circle cx="-1.4" cy="-1.4" r="1.1" fill="#fff" opacity=".5"/></g><g transform="translate(270 226)"><circle r="7" fill="url(#mand)"/><circle cx="-2" cy="-2" r="1.8" fill="#fff" opacity=".35"/><path d="M1-9c4-4 9-2 9 1-4 2-7 1-9-1z" fill="#4E8A3A"/></g><g transform="translate(342 226)"><circle r="6" fill="url(#mand)"/><circle cx="-2" cy="-2" r="1.8" fill="#fff" opacity=".35"/><path d="M1-8c4-4 9-2 9 1-4 2-7 1-9-1z" fill="#4E8A3A"/></g><g transform="translate(70 222)"><circle r="6" fill="url(#mand)"/><circle cx="-2" cy="-2" r="1.8" fill="#fff" opacity=".35"/><path d="M1-8c4-4 9-2 9 1-4 2-7 1-9-1z" fill="#4E8A3A"/></g><g transform="translate(574 222)"><circle r="6" fill="url(#mand)"/><circle cx="-2" cy="-2" r="1.8" fill="#fff" opacity=".35"/><path d="M1-8c4-4 9-2 9 1-4 2-7 1-9-1z" fill="#4E8A3A"/></g>
+      <g class="ti" tabindex="0" role="button" data-n="Пряный тыквенный крем-суп" data-d="Большая кастрюля, чтобы каждый попробовал: имбирь, корица, кокосовые сливки и тыквенные семечки" aria-label="Пряный тыквенный крем-суп"><g transform="translate(320 120)"><ellipse cy="10" rx="66" ry="40" fill="#000" opacity=".22"/><rect x="-74" y="-8" width="22" height="12" rx="6" fill="url(#iron)"/><rect x="52" y="-8" width="22" height="12" rx="6" fill="url(#iron)"/><ellipse rx="58" ry="46" fill="url(#iron)"/><ellipse rx="51" ry="40" fill="#2E2E2E"/><ellipse rx="48" ry="37" fill="url(#soupg)"/><path d="M-26 -2c10-16 38-14 38 2s-28 18-32 4" stroke="#FFF4DE" stroke-width="5" fill="none" stroke-linecap="round" opacity=".92"/><g fill="#7C9A3A"><ellipse cx="16" cy="18" rx="3.4" ry="1.8" transform="rotate(20 16 18)"/><ellipse cx="-18" cy="16" rx="3.4" ry="1.8" transform="rotate(-30 -18 16)"/><ellipse cx="26" cy="-14" rx="3.4" ry="1.8" transform="rotate(40 26 -14)"/><ellipse cx="-30" cy="-12" rx="3.4" ry="1.8" transform="rotate(10 -30 -12)"/><ellipse cx="4" cy="24" rx="3.4" ry="1.8" transform="rotate(0 4 24)"/></g><ellipse cx="-24" cy="-22" rx="16" ry="5" fill="#fff" opacity=".18"/><path d="M40 -26l22 -34" stroke="#C9A06A" stroke-width="5" stroke-linecap="round"/><ellipse cx="34" cy="-18" rx="9" ry="6" fill="#B8894F"/><g class="steam" stroke="#fff" stroke-opacity=".55" stroke-width="3.2" fill="none" stroke-linecap="round"><path d="M-18 -48c-6-8 6-12 0-20"/><path d="M2 -52c-6-8 6-12 0-20"/><path d="M20 -48c-6-8 6-12 0-20"/></g></g></g><g class="ti" tabindex="0" role="button" data-n="Слабосолёная рыба" data-d="Солим сами и много, с укропом и лимоном, на тостах со сливочным сыром" aria-label="Слабосолёная рыба"><g transform="translate(112 72)"><ellipse cy="5" rx="46" ry="29.28" fill="#000" opacity=".18"/><ellipse rx="44" ry="27.28" fill="url(#pl)"/><ellipse rx="34.32" ry="21.119999999999997" fill="#FBF7EF" stroke="#E6DCCB" stroke-width="1"/><g stroke="#F9C9B2" stroke-width=".8"><path d="M-28 -10c6-9 26-9 32 0-6 9-26 9-32 0z" fill="url(#salm)"/><path d="M-22 -12l20 0M-20 -7l16 0" stroke="#FFE0D2" stroke-width="1.2" opacity=".7"/><path d="M-6 -6c6-9 26-9 32 0-6 9-26 9-32 0z" fill="url(#salm)"/><path d="M0 -8l20 0M2 -3l16 0" stroke="#FFE0D2" stroke-width="1.2" opacity=".7"/><path d="M-24 6c6-9 26-9 32 0-6 9-26 9-32 0z" fill="url(#salm)"/><path d="M-18 4l20 0M-16 9l16 0" stroke="#FFE0D2" stroke-width="1.2" opacity=".7"/><path d="M-2 8c6-9 26-9 32 0-6 9-26 9-32 0z" fill="url(#salm)"/><path d="M4 6l20 0M6 11l16 0" stroke="#FFE0D2" stroke-width="1.2" opacity=".7"/></g><circle cx="26" cy="-12" r="7" fill="url(#lem)"/><path d="M22-12h8M26-16v8" stroke="#FFF6C8" stroke-width=".8"/><g stroke="#4E8A3A" stroke-width="1.3" stroke-linecap="round"><path d="M-30 12l5-4M-27 14l3-6M-24 13l1-6M18 18l4-5M21 19l2-6"/></g></g></g><g class="ti" tabindex="0" role="button" data-n="Брускетты с тыквой" data-d="Печёная тыква, горгонзола, кедровые орешки и капля мёда" aria-label="Брускетты с тыквой"><g transform="translate(216 72)"><rect x="-52" y="-26" width="104" height="54" rx="9" fill="#000" opacity=".18" transform="translate(0 4)"/><rect x="-52" y="-26" width="104" height="54" rx="9" fill="url(#board)"/><path d="M-46-20h92" stroke="#B88454" stroke-width="1" opacity=".6"/><circle cx="46" cy="0" r="3" fill="#6B4428"/><g transform="translate(-28 -9) rotate(-6)"><rect x="-16" y="-9" width="32" height="18" rx="6" fill="#D9AE6E"/><rect x="-14" y="-7" width="28" height="14" rx="5" fill="#F0CF92"/><path d="M-10-2c4-4 8-4 10 0 2-4 6-4 8 0-2 5-14 6-18 0z" fill="#E8893A"/><circle cx="-3" cy="3" r="2.6" fill="#DDE6E8"/><circle cx="5" cy="-3" r="2" fill="#EEF2F2"/><circle cx="1" cy="1" r="1.2" fill="#F2E6B8"/><circle cx="8" cy="3" r="1.1" fill="#F2E6B8"/><path d="M-12 5c8-2 16 2 24-2" stroke="#E1B45E" stroke-width="1" fill="none"/></g><g transform="translate(8 -10) rotate(4)"><rect x="-16" y="-9" width="32" height="18" rx="6" fill="#D9AE6E"/><rect x="-14" y="-7" width="28" height="14" rx="5" fill="#F0CF92"/><path d="M-10-2c4-4 8-4 10 0 2-4 6-4 8 0-2 5-14 6-18 0z" fill="#E8893A"/><circle cx="-3" cy="3" r="2.6" fill="#DDE6E8"/><circle cx="5" cy="-3" r="2" fill="#EEF2F2"/><circle cx="1" cy="1" r="1.2" fill="#F2E6B8"/><circle cx="8" cy="3" r="1.1" fill="#F2E6B8"/><path d="M-12 5c8-2 16 2 24-2" stroke="#E1B45E" stroke-width="1" fill="none"/></g><g transform="translate(-12 11) rotate(3)"><rect x="-16" y="-9" width="32" height="18" rx="6" fill="#D9AE6E"/><rect x="-14" y="-7" width="28" height="14" rx="5" fill="#F0CF92"/><path d="M-10-2c4-4 8-4 10 0 2-4 6-4 8 0-2 5-14 6-18 0z" fill="#E8893A"/><circle cx="-3" cy="3" r="2.6" fill="#DDE6E8"/><circle cx="5" cy="-3" r="2" fill="#EEF2F2"/><circle cx="1" cy="1" r="1.2" fill="#F2E6B8"/><circle cx="8" cy="3" r="1.1" fill="#F2E6B8"/><path d="M-12 5c8-2 16 2 24-2" stroke="#E1B45E" stroke-width="1" fill="none"/></g><g transform="translate(26 11) rotate(-5)"><rect x="-16" y="-9" width="32" height="18" rx="6" fill="#D9AE6E"/><rect x="-14" y="-7" width="28" height="14" rx="5" fill="#F0CF92"/><path d="M-10-2c4-4 8-4 10 0 2-4 6-4 8 0-2 5-14 6-18 0z" fill="#E8893A"/><circle cx="-3" cy="3" r="2.6" fill="#DDE6E8"/><circle cx="5" cy="-3" r="2" fill="#EEF2F2"/><circle cx="1" cy="1" r="1.2" fill="#F2E6B8"/><circle cx="8" cy="3" r="1.1" fill="#F2E6B8"/><path d="M-12 5c8-2 16 2 24-2" stroke="#E1B45E" stroke-width="1" fill="none"/></g></g></g><g class="ti" tabindex="0" role="button" data-n="Оливье" data-d="Вегетарианский вариант новогоднего оливье, с домашним йогуртом" aria-label="Оливье"><g transform="translate(116 176)"><ellipse cy="5" rx="42" ry="26.8" fill="#000" opacity=".18"/><ellipse rx="40" ry="24.8" fill="url(#pl)"/><ellipse rx="31.200000000000003" ry="19.2" fill="#FBF7EF" stroke="#E6DCCB" stroke-width="1"/><ellipse rx="27" ry="16" fill="url(#oliv)"/><g fill="#8DBA4E"><circle cx="-12" cy="-6" r="2.6"/><circle cx="8" cy="-9" r="2.6"/><circle cx="14" cy="4" r="2.6"/><circle cx="-6" cy="8" r="2.6"/><circle cx="0" cy="-1" r="2.6"/><circle cx="-18" cy="3" r="2.6"/><circle cx="18" cy="-3" r="2.6"/></g><g fill="#F4A259"><rect x="-4" y="-12" width="5" height="5" rx="1"/><rect x="9" y="7" width="5" height="5" rx="1"/><rect x="-16" y="-2" width="4" height="4" rx="1"/></g><g fill="#F7F2E0"><rect x="2" y="2" width="5" height="4" rx="1"/><rect x="-10" y="4" width="4" height="4" rx="1"/></g><path d="M-4-14l5 4M2-15l1 5" stroke="#4E8A3A" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="ti" tabindex="0" role="button" data-n="Салат со свёклой и апельсином" data-d="Руккола, орешки, медово-горчичная заправка отдельно" aria-label="Салат со свёклой и апельсином"><g transform="translate(424 72)"><ellipse cy="5" rx="44" ry="28.04" fill="#000" opacity=".18"/><ellipse rx="42" ry="26.04" fill="url(#pl)"/><ellipse rx="32.76" ry="20.16" fill="#FBF7EF" stroke="#E6DCCB" stroke-width="1"/><g fill="#5E9A3A"><path d="M-26-6c8-9 18-7 22 2-8 6-16 6-22-2z"/><path d="M4-18c8-6 18-2 20 6-8 4-16 2-20-6z"/><path d="M-12 10c8-6 18-4 20 4-8 4-16 4-20-4z"/><path d="M14 4c6-6 16-4 18 4-6 4-14 4-18-4z" fill="#79B04C"/></g><g fill="url(#beetg)"><rect x="-18" y="-2" width="9" height="8" rx="2"/><rect x="0" y="-8" width="9" height="8" rx="2"/><rect x="10" y="6" width="9" height="8" rx="2"/><rect x="-6" y="10" width="9" height="8" rx="2"/><rect x="16" y="-14" width="9" height="8" rx="2"/><rect x="-24" y="6" width="9" height="8" rx="2"/></g><g fill="#F2A23A" stroke="#FFD08A" stroke-width=".8"><path d="M-30 2a8 8 0 0 1 16 0z"/><path d="M2 16a8 8 0 0 1 16 0z"/></g><g fill="#C9A06A"><circle cx="-2" cy="2" r="2.2"/><circle cx="22" cy="-2" r="2"/><circle cx="-14" cy="-12" r="1.8"/></g></g></g><g class="ti" tabindex="0" role="button" data-n="Закуски к столу" data-d="Овощные палочки с хумусом и соусами, свежие фрукты" aria-label="Закуски к столу"><g transform="translate(222 178)"><ellipse cy="5" rx="48" ry="30.52" fill="#000" opacity=".18"/><ellipse rx="46" ry="28.52" fill="url(#pl)"/><ellipse rx="35.88" ry="22.08" fill="#FBF7EF" stroke="#E6DCCB" stroke-width="1"/><circle cx="20" cy="0" r="14" fill="#F3EAD7" stroke="#E0D4BC"/><circle cx="20" cy="0" r="10" fill="url(#hum)"/><path d="M14-2q6 5 12 0" stroke="#B8894F" stroke-width="1.2" fill="none"/><circle cx="22" cy="-3" r="1.6" fill="#7A9A3A"/><g stroke-linecap="round" stroke-width="5"><path d="M-36-10l20 3" stroke="#F08A2A"/><path d="M-38-1l20 1" stroke="#8FC266"/><path d="M-36 8l20-2" stroke="#F08A2A"/><path d="M-30 16l16-6" stroke="#8FC266"/></g><g stroke="#FFC98A" stroke-width="1" stroke-linecap="round"><path d="M-34-10l16 2M-34 8l16-1"/></g><circle cx="-4" cy="-18" r="5" fill="#C2185B"/><circle cx="-6" cy="-19" r="1.4" fill="#fff" opacity=".5"/><circle cx="6" cy="-20" r="4" fill="#F7D046"/><circle cx="2" cy="18" r="4.5" fill="#6A2C70"/></g></g><g class="ti" tabindex="0" role="button" data-n="Запечённая тыква" data-d="Тёплая, карамелизованная, с шариком ванильного мороженого" aria-label="Запечённая тыква"><g transform="translate(418 176)"><ellipse cy="5" rx="42" ry="26.8" fill="#000" opacity=".18"/><ellipse rx="40" ry="24.8" fill="url(#pl)"/><ellipse rx="31.200000000000003" ry="19.2" fill="#FBF7EF" stroke="#E6DCCB" stroke-width="1"/><g stroke="#B5561A" stroke-width=".8"><path d="M-28 6c4-18 20-24 28-24-4 10-10 22-28 24z" fill="url(#pumpg)"/><path d="M-6 16c4-18 20-24 28-24-4 10-10 22-28 24z" fill="url(#pumpg)"/><path d="M-22 20c4-10 12-12 18-12-2 6-6 12-18 12z" fill="url(#pumpg)"/></g><g fill="#5A3A1E" opacity=".6"><circle cx="-14" cy="-2" r="1"/><circle cx="6" cy="6" r="1"/></g><circle cx="16" cy="-12" r="11" fill="url(#ice)"/><path d="M6-11c4 4 16 4 20 0" stroke="#EADCB8" stroke-width="2" fill="none"/><path d="M10-20c3-3 9-3 12 0" stroke="#fff" stroke-width="2" fill="none" opacity=".7"/><path d="M12-4c2 4 6 6 10 4" stroke="#C98A3A" stroke-width="1.6" fill="none"/></g></g><g class="ti" tabindex="0" role="button" data-n="Кексы из духовки" data-d="Имбирно-апельсиновые, яблочные с корицей и пряные тыквенные" aria-label="Кексы из духовки"><g transform="translate(528 72)"><rect x="-54" y="-28" width="108" height="58" rx="12" fill="#000" opacity=".18" transform="translate(0 4)"/><rect x="-54" y="-28" width="108" height="58" rx="12" fill="url(#tray)" stroke="#9A7445"/><g transform="translate(-32 -12)"><circle r="14" fill="url(#cup)"/><path d="M-12-2a12 12 0 0 0 24 0" stroke="#8A5A2A" stroke-width="1" fill="none" opacity=".6"/><circle r="10.5" fill="#F2B44C"/><circle cx="-3" cy="-3" r="3" fill="#fff" opacity=".35"/><path d="M-6 2q6-6 12 0" stroke="#FFF4DE" stroke-width="2" fill="none"/></g><g transform="translate(0 -12)"><circle r="14" fill="url(#cup)"/><path d="M-12-2a12 12 0 0 0 24 0" stroke="#8A5A2A" stroke-width="1" fill="none" opacity=".6"/><circle r="10.5" fill="#9A5A2E"/><circle cx="-3" cy="-3" r="3" fill="#fff" opacity=".35"/><circle cx="2" cy="2" r="1.4" fill="#F2E6B8"/><circle cx="-3" cy="3" r="1.2" fill="#F2E6B8"/></g><g transform="translate(32 -12)"><circle r="14" fill="url(#cup)"/><path d="M-12-2a12 12 0 0 0 24 0" stroke="#8A5A2A" stroke-width="1" fill="none" opacity=".6"/><circle r="10.5" fill="#E07B2A"/><circle cx="-3" cy="-3" r="3" fill="#fff" opacity=".35"/><circle cx="0" cy="0" r="2" fill="#7A3E12"/></g><g transform="translate(-32 14)"><circle r="14" fill="url(#cup)"/><path d="M-12-2a12 12 0 0 0 24 0" stroke="#8A5A2A" stroke-width="1" fill="none" opacity=".6"/><circle r="10.5" fill="#E07B2A"/><circle cx="-3" cy="-3" r="3" fill="#fff" opacity=".35"/><circle cx="0" cy="0" r="2" fill="#7A3E12"/></g><g transform="translate(0 14)"><circle r="14" fill="url(#cup)"/><path d="M-12-2a12 12 0 0 0 24 0" stroke="#8A5A2A" stroke-width="1" fill="none" opacity=".6"/><circle r="10.5" fill="#F2B44C"/><circle cx="-3" cy="-3" r="3" fill="#fff" opacity=".35"/><path d="M-6 2q6-6 12 0" stroke="#FFF4DE" stroke-width="2" fill="none"/></g><g transform="translate(32 14)"><circle r="14" fill="url(#cup)"/><path d="M-12-2a12 12 0 0 0 24 0" stroke="#8A5A2A" stroke-width="1" fill="none" opacity=".6"/><circle r="10.5" fill="#9A5A2E"/><circle cx="-3" cy="-3" r="3" fill="#fff" opacity=".35"/><circle cx="2" cy="2" r="1.4" fill="#F2E6B8"/></g></g></g><g class="ti" tabindex="0" role="button" data-n="Сливочное пиво" data-d="Тёплое, пряное, со сливочной пенкой. Безалкогольное" aria-label="Сливочное пиво"><g transform="translate(526 178)"><ellipse cy="22" rx="56" ry="10" fill="#000" opacity=".18"/><g transform="translate(-26 0)"><rect x="-17" y="-26" width="34" height="48" rx="7" fill="url(#beerg)" stroke="#9A6A2A"/><path d="M17-16h8a9 9 0 0 1 0 18h-8" stroke="#9A6A2A" stroke-width="4" fill="none"/><path d="M-19-26c2-11 36-11 38 0 0 4-38 4-38 0z" fill="#FFF8E6"/><circle cx="-6" cy="-30" r="4" fill="#FFFDF4"/><circle cx="6" cy="-31" r="3.4" fill="#FFFDF4"/><path d="M-10-14v28" stroke="#fff" stroke-width="3" opacity=".25"/></g><g transform="translate(14 6)"><rect x="-11" y="-14" width="22" height="28" rx="4" fill="url(#beerg)" stroke="#9A6A2A"/><path d="M11-8h4a5 5 0 0 1 0 10h-4" stroke="#9A6A2A" stroke-width="3" fill="none"/><path d="M-13-14c2-8 24-8 26 0 0 3-26 3-26 0z" fill="#FFF8E6"/><path d="M-5-6v16" stroke="#fff" stroke-width="2" opacity=".25"/></g><g transform="translate(40 -8)"><rect x="-11" y="-14" width="22" height="28" rx="4" fill="url(#beerg)" stroke="#9A6A2A"/><path d="M11-8h4a5 5 0 0 1 0 10h-4" stroke="#9A6A2A" stroke-width="3" fill="none"/><path d="M-13-14c2-8 24-8 26 0 0 3-26 3-26 0z" fill="#FFF8E6"/><path d="M-5-6v16" stroke="#fff" stroke-width="2" opacity=".25"/></g><g class="steam" stroke="#fff" stroke-opacity=".45" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M-32-38c-4-6 4-8 0-14"/><path d="M-20-40c-4-6 4-8 0-14"/></g></g></g><g class="ti" tabindex="0" role="button" data-n="Чай" data-d="Горячий чай весь вечер, чтобы дожить до рассвета" aria-label="Чай"><g transform="translate(320 208)"><ellipse cy="6" rx="30" ry="12" fill="#000" opacity=".2"/><ellipse rx="26" ry="18" fill="url(#teag)"/><path d="M24-2l16-9" stroke="#4A7058" stroke-width="5" stroke-linecap="round"/><path d="M-26-6c-11 0-11 14 0 14" stroke="#4A7058" stroke-width="4" fill="none"/><ellipse cy="-12" rx="12" ry="4" fill="#3E5E4A"/><circle cy="-17" r="3.6" fill="#E1B45E"/><ellipse cx="-8" cy="-4" rx="8" ry="3" fill="#fff" opacity=".2"/><g class="steam" stroke="#fff" stroke-opacity=".5" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M40-16c-4-6 4-8 0-14"/></g></g></g>
+    
+      <g transform="translate(26 150) scale(0.9)"><ellipse cy="74" rx="34" ry="7" fill="#000" opacity=".35"/><rect x="-6" y="56" width="12" height="16" fill="#5A3A22"/><path d="M0-58L-26-18h10L-34 14h12L-42 52h84L22 14h12L16-18h10z" fill="url(#fir)"/><path d="M-20-10q20 10 40 0M-28 24q28 12 56 0" stroke="#E1B45E" stroke-width="1.6" fill="none"/><circle cx="-12" cy="-24" r="4.2" fill="url(#bR)"/><circle cx="10" cy="-6" r="4.2" fill="url(#bG)"/><circle cx="-16" cy="8" r="4.2" fill="url(#bG)"/><circle cx="18" cy="20" r="4.2" fill="url(#bR)"/><circle cx="-24" cy="40" r="4.2" fill="url(#bR)"/><circle cx="2" cy="34" r="4.2" fill="url(#bG)"/><circle cx="26" cy="44" r="4.2" fill="url(#bG)"/><circle cx="-4" cy="-40" r="4.2" fill="url(#bR)"/><path class="star" d="M0-72l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#FFE08A"/><circle cy="-66" r="12" fill="url(#tglow)"/></g><g transform="translate(614 150) scale(0.9)"><ellipse cy="74" rx="34" ry="7" fill="#000" opacity=".35"/><rect x="-6" y="56" width="12" height="16" fill="#5A3A22"/><path d="M0-58L-26-18h10L-34 14h12L-42 52h84L22 14h12L16-18h10z" fill="url(#fir)"/><path d="M-20-10q20 10 40 0M-28 24q28 12 56 0" stroke="#E1B45E" stroke-width="1.6" fill="none"/><circle cx="-12" cy="-24" r="4.2" fill="url(#bR)"/><circle cx="10" cy="-6" r="4.2" fill="url(#bG)"/><circle cx="-16" cy="8" r="4.2" fill="url(#bG)"/><circle cx="18" cy="20" r="4.2" fill="url(#bR)"/><circle cx="-24" cy="40" r="4.2" fill="url(#bR)"/><circle cx="2" cy="34" r="4.2" fill="url(#bG)"/><circle cx="26" cy="44" r="4.2" fill="url(#bG)"/><circle cx="-4" cy="-40" r="4.2" fill="url(#bR)"/><path class="star" d="M0-72l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#FFE08A"/><circle cy="-66" r="12" fill="url(#tglow)"/></g>
+    </svg>
+    <div class="ftip" id="ftip" aria-live="polite"><b>Нажмите на любое блюдо</b><span>и узнайте, что будет на столе ✨</span></div>
+  </div>
+
+
+  <div class="prow rv">
+    <figure class="ph"><img style="object-position:24% 100%;transform-origin:24% 100%" src="img/chef.jpg" alt="Шеф Иван готовит на кухне виллы" loading="lazy"><figcaption>Шеф Иван колдует на кухне</figcaption></figure>
+    <figure class="ph"><img style="object-position:50% 66%;transform-origin:50% 66%" src="img/cinema.jpg" alt="Общий стол с фруктами, овощами и закусками" loading="lazy"><figcaption>Кинозал у проектора</figcaption></figure>
+  </div>
+  <div class="course rv"><h3>Холодные закуски</h3><div class="dishes">
+    <div class="dish"><b>Слабосолёная рыба домашнего посола</b><p>Солим сами и много, чтобы хватило всем. С укропом и лимоном, на хрустящих тостах со сливочным сыром.</p></div>
+    <div class="dish"><b>Брускетты с запечённой тыквой</b><p>Пряная печёная тыква, горгонзола, кедровые орешки и капля мёда. Для тех, кто не любит голубые сыры, — вариант со сливочным сыром.</p></div>
+    <div class="dish"><b>Оливье</b><p>Вегетарианский вариант новогоднего оливье, с домашним йогуртом.</p></div>
+    <div class="dish"><b>Салат с печёной свёклой и апельсином</b><p>Руккола, орешки, медово-горчичная заправка отдельно.</p></div>
+    <div class="dish"><b>Закуски к столу</b><p>Овощные палочки с хумусом и соусами, свежие фрукты.</p></div>
+  </div></div>
+  <div class="course rv"><h3>Тыквенная магия</h3><div class="dishes">
+    <div class="dish"><b>Пряный тыквенный крем-суп</b><p>Большая кастрюля, чтобы каждый попробовал. Бархатный, с имбирём и корицей, сверху кокосовые сливки и жареные тыквенные семечки.</p></div>
+    <div class="dish"><b>Запечённая тыква с пряностями</b><p>Тёплая, карамелизованная, с шариком ванильного мороженого.</p></div>
+  </div></div>
+  <div class="course rv"><h3>Сладкое и зелья</h3><figure class="ph" style="aspect-ratio:16/10;margin:0 0 12px"><img style="object-position:1% 41%;transform-origin:1% 41%" src="img/beer.jpg" alt="Кружка сливочного пива с пенкой у свечи" loading="lazy"><figcaption>Сливочное пиво по-хогвартски</figcaption></figure><div class="dishes">
+    <div class="dish"><b>Имбирно-апельсиновые кексы</b><p>Домашние, тёплые, прямо из духовки, с апельсиновой глазурью.</p></div>
+    <div class="dish"><b>Яблочные кексы с корицей</b><p>Пахнут Рождеством на весь дом.</p></div>
+    <div class="dish"><b>Тыквенные кексы</b><p>Пряные, с корицей и мускатом, как в осенней сказке.</p></div>
+    <div class="dish"><b>Сливочное пиво по-хогвартски</b><p>Тёплое, пряное, со сливочной пенкой. Безалкогольное.</p></div>
+    <div class="dish"><b>Чай и вода</b><p>Весь вечер на столе.</p></div>
+  </div></div>
+  
+<style>
+.potions{margin:8px 0 22px;background:var(--deep);border-radius:22px;padding:22px 16px 16px;color:#F6EEDF}
+.potions h3{font-size:28px;color:#F1DDB3;margin-bottom:4px}
+.potions .ph2{color:#B9C7BE;font-size:14px;margin:0 0 12px}
+.shelf{display:flex;justify-content:space-between;align-items:flex-end;gap:4px;border-bottom:6px solid #5A4632;border-radius:2px;padding:0 4px}
+.pot{background:none;border:0;padding:0;flex:1;display:flex;flex-direction:column;align-items:center;cursor:pointer;min-height:44px;color:#D9CFC0}
+.pot svg{width:100%;max-width:62px;height:auto;transition:transform .4s,filter .4s}
+.pot span{font-size:11px;line-height:1.2;margin-top:4px;text-align:center;min-height:2.4em;padding:0 2px;hyphens:none;overflow-wrap:normal}
+@media(max-width:480px){.pot span{font-size:10px}}
+.pot .bub{opacity:0}
+.pot.on svg{animation:wig .6s ease-in-out;filter:drop-shadow(0 0 12px rgba(255,214,130,.9))}
+.pot.on .bub{animation:bub 1.2s ease-in infinite}.pot.on .b2{animation-delay:.5s}
+@keyframes wig{25%{transform:rotate(-8deg)}60%{transform:rotate(6deg)}}
+@keyframes bub{0%{opacity:.9;transform:translateY(0)}100%{opacity:0;transform:translateY(-26px)}}
+.pdesc{margin:14px 0 0;min-height:1.5em;font:italic 600 20px/1.3 "Cormorant Garamond",serif;color:#FFE7A6;text-align:center}
+.pot:focus-visible{outline:2px solid #FFE7A6;outline-offset:2px;border-radius:8px}
+</style>
+  <div class="potions rv">
+    <h3>Полка зелий</h3><p class="ph2">Нажмите на бутылочку, чтобы узнать, что внутри.</p>
+    <div class="shelf"><button class="pot" type="button" data-n="Тыквенный эликсир" data-d="Пряный тыквенный крем-суп: целая кастрюля магии" aria-label="Тыквенный эликсир"><svg viewBox="0 0 48 70"><path d="M8 44c6-3 26-3 32 0 0 8-7 14-16 14S8 52 8 44z" fill="#E8893A" class="liq"/><circle class="bub" cx="20" cy="54" r="2" fill="#fff"/><circle class="bub b2" cx="28" cy="58" r="1.5" fill="#fff"/><path d="M18 30c-8 4-12 10-12 18 0 10 8 16 18 16s18-6 18-16c0-8-4-14-12-18V16h-12z" fill="rgba(255,255,255,.12)" stroke="#C9A06A" stroke-width="2"/><rect x="17" y="6" width="14" height="8" rx="2" fill="#7A4E2A"/></svg><span>Тыквенный эликсир</span></button><button class="pot" type="button" data-n="Сливочное пиво" data-d="Тёплое, пряное, со сливочной пенкой. Без градусов" aria-label="Сливочное пиво"><svg viewBox="0 0 48 70"><path d="M12 36h24v24a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4z" fill="#D9A14A" class="liq"/><circle class="bub" cx="20" cy="54" r="2" fill="#fff"/><circle class="bub b2" cx="28" cy="58" r="1.5" fill="#fff"/><path d="M16 14h16v8l4 6v32a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V28l4-6z" fill="rgba(255,255,255,.12)" stroke="#C9A06A" stroke-width="2"/><rect x="17" y="6" width="14" height="8" rx="2" fill="#7A4E2A"/></svg><span>Сливочное пиво</span></button><button class="pot" type="button" data-n="Искра апельсина" data-d="Имбирно-апельсиновые кексы с глазурью" aria-label="Искра апельсина"><svg viewBox="0 0 48 70"><path d="M11 46h26l3 8a6 6 0 0 1-6 8H14a6 6 0 0 1-6-8z" fill="#F2B44C" class="liq"/><circle class="bub" cx="20" cy="54" r="2" fill="#fff"/><circle class="bub b2" cx="28" cy="58" r="1.5" fill="#fff"/><path d="M20 12h8v12l12 30a6 6 0 0 1-6 8H14a6 6 0 0 1-6-8l12-30z" fill="rgba(255,255,255,.12)" stroke="#C9A06A" stroke-width="2"/><rect x="17" y="6" width="14" height="8" rx="2" fill="#7A4E2A"/></svg><span>Искра апельсина</span></button><button class="pot" type="button" data-n="Яблочный эликсир" data-d="Яблочные кексы с корицей: пахнут Рождеством" aria-label="Яблочный эликсир"><svg viewBox="0 0 48 70"><path d="M7 44h34v14a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4z" fill="#A8452F" class="liq"/><circle class="bub" cx="20" cy="54" r="2" fill="#fff"/><circle class="bub b2" cx="28" cy="58" r="1.5" fill="#fff"/><path d="M19 12h10v10c8 3 12 9 12 18v18a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V40c0-9 4-15 12-18z" fill="rgba(255,255,255,.12)" stroke="#C9A06A" stroke-width="2"/><rect x="17" y="6" width="14" height="8" rx="2" fill="#7A4E2A"/></svg><span>Яблочный эликсир</span></button><button class="pot" type="button" data-n="Зелье бодрости" data-d="Горячий чай весь вечер, чтобы встретить рассвет" aria-label="Зелье бодрости"><svg viewBox="0 0 48 70"><path d="M7 46c8-3 26-3 34 0-1 10-8 18-17 18S8 56 7 46z" fill="#8FB36B" class="liq"/><circle class="bub" cx="20" cy="54" r="2" fill="#fff"/><circle class="bub b2" cx="28" cy="58" r="1.5" fill="#fff"/><path d="M20 10h8v14c10 4 14 12 14 20 0 12-8 20-18 20S6 56 6 44c0-8 4-16 14-20z" fill="rgba(255,255,255,.12)" stroke="#C9A06A" stroke-width="2"/><rect x="17" y="6" width="14" height="8" rx="2" fill="#7A4E2A"/></svg><span>Зелье бодрости</span></button></div>
+    <p class="pdesc" id="potd" aria-live="polite">✨</p>
+  </div>
+  <p class="note rv">Меню предварительное: финальное обсудим в новогоднем чате. Если есть аллергии или особенности питания, скажите заранее.</p>
+</section>
+
+<style>
+.cinema{margin-top:42px;background:var(--deep);color:#F6EEDF;border-radius:22px;padding:28px;position:relative;overflow:hidden}
+.cinema h2{color:#F6EEDF;font-size:clamp(30px,5vw,42px)}
+.cinema p{color:#D9CFC0;margin:10px 0 0;max-width:38em}
+.reel{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.reel span{border:1px solid rgba(225,180,94,.5);color:#F1DDB3;border-radius:12px;padding:8px 12px;font-size:14px}
+</style>
+<section class="wrap rv" id="cinema">
+  <div class="cinema">
+    <h2>🎬 Кинозал замка</h2>
+    <p>Гасим свет, включаем проектор и всей компанией смотрим первые серии нового «Гарри Поттера». Кто захочет продолжить, включим любимые старые фильмы.</p>
+    <figure class="ph" style="aspect-ratio:16/10;margin:18px 0 0"><img style="object-position:71% 60%;transform-origin:71% 60%" src="img/table3.jpg" alt="Фильм на большом экране проектора в тёмной комнате" loading="lazy"><figcaption>Так выглядит наш общий стол</figcaption></figure>
+    <div class="reel"><span>Новый сезон</span><span>Классика по желанию</span><span>Сливочное пиво в руке</span></div>
+  </div>
+</section>
+
+<style>
+.morning{margin-top:20px;background:linear-gradient(160deg,#F2C98A,#E79A6A 55%,#7A2E2A);color:#2B1A12;border-radius:22px;padding:28px}
+.morning h2{font-size:clamp(30px,5vw,42px)}
+.morning .sub{color:#4A2D20}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.steps div{border-top:1px solid rgba(43,26,18,.35);padding-top:12px}
+.steps b{display:block;font:600 23px "Cormorant Garamond",serif}
+.steps p{margin:4px 0 0;font-size:15px;color:#3A2318}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="wrap rv" id="jan1">
+  <div class="morning">
+    <h2>🌅 1 января: первые лучи 2027 в океане</h2>
+    <p class="sub">По желанию. Кто не сёрфит, едет с нами за компанию.</p>
+    <div class="steps">
+      <div><figure class="ph" style="aspect-ratio:4/3;margin-bottom:10px"><img style="object-position:50% 61%;transform-origin:50% 61%" src="img/surf.jpg" alt="Сёрфер в океане на рассвете" loading="lazy"><figcaption>Первые лучи 2027</figcaption></figure><b>Рассвет</b><p>Едем в Кедунгу: тихий и спокойный спот. Встречаем первое солнце года в океане на сёрфе.</p></div>
+      <div><b>Завтрак</b><p>Вкусно завтракаем все вместе, например в Little Ripper, если будут открыты.</p></div>
+      <div><figure class="ph" style="aspect-ratio:4/3;margin-bottom:10px"><img style="object-position:48% 61%;transform-origin:48% 61%" src="img/fall.jpg" alt="Водопад в тропических джунглях с высоты" loading="lazy"><figcaption>Водопад в джунглях</figcaption></figure><b>Водопад</b><p>По желанию едем купаться и прыгать на водопад и врываемся в 2027 активно.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.box h3{font-size:27px;margin-bottom:10px}
+.box ul{margin:0;padding-left:20px}
+.box li{margin-bottom:7px}
+.box li::marker{content:"✦  ";color:var(--gold)}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+<section class="wrap block" id="info">
+  <h2 class="rv">Что взять с собой</h2>
+  <div class="dress rv">
+    <figure class="ph"><img src="img/robe.jpg" alt="Гостья в бархатной мантии с чашкой чая" loading="lazy"><figcaption>Волшебные акценты очень приветствуются</figcaption></figure>
+    <div class="two" style="grid-template-columns:1fr">
+    <div class="box"><h3>🎁 Ништяки</h3><ul>
+      <li>Подарочек под ёлку: будем рады любым.</li>
+      <li>Что-то вкусное к столу от себя.</li>
+      <li>Музыкальный инструмент, если есть.</li>
+      <li>На утро 1 января: купальник и хорошее настроение.</li>
+    </ul></div>
+    <div class="box"><h3>🪄 Дресс-код и атмосфера</h3><ul>
+      <li>Свободный, но волшебные акценты приветствуются: шарф, мантия, палочка, очки.</li>
+      <li>Дом украшен к празднику, будет ёлка или нарядная пальма.</li>
+      <li>Вечеринка безалкогольная.</li>
+      <li>Сидим примерно до 2 ночи, не всю ночь.</li>
+    </ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ticket{margin:46px 0 30px;border:2px dashed var(--gold);border-radius:22px;padding:26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--card)}
+.ticket h2{font-size:clamp(30px,5vw,44px)}
+.ticket p{margin:8px 0 0;color:var(--muted)}
+.buy{position:relative;z-index:3;display:inline-flex;align-items:center;justify-content:center;margin-top:16px;min-height:52px;padding:0 26px;border-radius:26px;background:var(--wine);color:#fff;font:700 17px Manrope;text-decoration:none;box-shadow:0 8px 22px rgba(122,46,42,.3);transition:transform .2s}
+.buy:hover{transform:translateY(-2px)}
+.buy:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.price{font:600 68px/1 "Cormorant Garamond",serif;color:var(--wine);text-align:right}
+.price small{display:block;font:500 14px Manrope;color:var(--muted);margin-top:14px}
+@media(max-width:600px){.ticket{grid-template-columns:1fr}.price{text-align:left}}
+footer{padding:10px 0 44px;color:var(--muted);font-size:14px;text-align:center}
+</style>
+
+<style>
+.oracle{margin-top:44px;background:radial-gradient(120% 100% at 50% 0%,#2A2350,#15122B 70%);color:#F6EEDF;border-radius:24px;padding:30px 22px;text-align:center;overflow:hidden}
+.oracle h2{color:#F6EEDF;font-size:clamp(30px,5vw,42px)}
+.oracle .sub{color:#C9C2E6;margin:8px auto 18px}
+#ball{width:190px;height:auto;display:block;margin:0 auto;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#ball .sw{transform-origin:100px 92px;animation:spin 9s linear infinite}
+#ball .sw2{transform-origin:100px 92px;animation:spin 13s linear infinite reverse}
+#ball.go .sw{animation-duration:.8s}#ball.go .sw2{animation-duration:1.1s}
+#ball.go .glass{filter:drop-shadow(0 0 22px #B9A8FF)}
+@keyframes spin{to{transform:rotate(360deg)}}
+#pred{min-height:3.2em;font:italic 600 clamp(22px,5vw,28px)/1.25 "Cormorant Garamond",serif;color:#FFE7A6;margin:18px auto 14px;max-width:24em;transition:opacity .5s}
+#pred.hide{opacity:0}
+#askb{min-height:48px;padding:0 22px;border-radius:24px;border:1px solid rgba(255,231,166,.6);background:rgba(255,231,166,.1);color:#FFE7A6;font:600 15px Manrope;cursor:pointer}
+#askb:focus-visible{outline:2px solid #FFE7A6;outline-offset:3px}
+</style>
+<section class="wrap rv" id="oracle">
+  <div class="oracle">
+    <h2>🔮 Предсказание на 2027</h2>
+    <p class="sub">Коснитесь шара и загляните в свой новый год.</p>
+    <svg id="ball" viewBox="0 0 200 200" role="button" tabindex="0" aria-label="Хрустальный шар: нажмите, чтобы получить предсказание">
+      <defs><radialGradient id="bg1" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#E9E2FF"/><stop offset=".35" stop-color="#8C7BE0"/><stop offset="1" stop-color="#2A2063"/></radialGradient>
+      <radialGradient id="bg2"><stop offset="0" stop-color="#FFE7A6" stop-opacity=".9"/><stop offset="1" stop-color="#FFE7A6" stop-opacity="0"/></radialGradient></defs>
+      <ellipse cx="100" cy="182" rx="58" ry="9" fill="#000" opacity=".35"/>
+      <path d="M58 182c4-18 18-24 42-24s38 6 42 24z" fill="#7A2E2A"/><path d="M58 182h84" stroke="#E1B45E" stroke-width="3"/>
+      <g class="glass"><circle cx="100" cy="92" r="68" fill="url(#bg1)"/>
+      <g class="sw" fill="none" stroke="#FFE7A6" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"><path d="M60 92c10-30 50-40 70-10"/><path d="M140 100c-12 26-48 30-66 6"/></g>
+      <g class="sw2" fill="#FFF6DC"><circle cx="78" cy="70" r="2"/><circle cx="128" cy="78" r="1.6"/><circle cx="110" cy="124" r="2.2"/><circle cx="72" cy="112" r="1.4"/></g>
+      <circle cx="100" cy="92" r="30" fill="url(#bg2)" opacity=".5"/>
+      <ellipse cx="76" cy="62" rx="16" ry="9" fill="#fff" opacity=".35" transform="rotate(-30 76 62)"/></g>
+    </svg>
+    <p id="pred" aria-live="polite">Шар ждёт вашего вопроса…</p>
+    <button id="askb" type="button">✨ Заглянуть в будущее</button>
+  </div>
+</section>
+<section class="wrap rv" style="margin-top:42px">
+  <figure class="ph wide" style="aspect-ratio:3/4;max-height:620px;margin:0"><img style="object-position:50% 50%;transform-origin:50% 50%" src="img/final.jpg" alt="Закат над Убудом и рисовыми полями с высоты" loading="lazy"><figcaption>До встречи в 2027 году !</figcaption></figure>
+</section>
+
+<style>
+.owlwrap{margin-top:40px;text-align:center;position:relative;overflow:hidden;padding-top:4px}
+.owlwrap h2{font-size:clamp(30px,5vw,42px)}
+#owl{width:300px;max-width:92%;height:auto;display:block;margin:10px auto 0;transform:translate(130%,-60%) rotate(12deg);opacity:0;transition:transform 1.6s cubic-bezier(.2,.8,.2,1),opacity .6s}
+#owl.in{transform:none;opacity:1}
+
+#owl .wl{transform-origin:66px 88px;transform-box:view-box;animation:flapL .4s ease-in-out infinite}
+#owl .wr{transform-origin:134px 88px;transform-box:view-box;animation:flapR .4s ease-in-out infinite}
+#owl.sit .wl{animation:none;transform:rotate(-62deg) scale(.62)}#owl.sit .wr{animation:none;transform:rotate(62deg) scale(.62)}
+#owl .wl,#owl .wr{transition:transform .8s}
+@keyframes flapL{50%{transform:rotate(-28deg)}}@keyframes flapR{50%{transform:rotate(28deg)}}
+#owl .eye{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.env{position:relative;width:min(320px,90%);margin:-6px auto 0;cursor:pointer;background:none;border:0;padding:0;display:block}
+.env svg{width:100%;height:auto;display:block}
+.env .flap{transform-origin:160px 6px;transition:transform .7s}
+.env.open .flap{transform:rotateX(180deg)}
+.letter{max-height:0;overflow:hidden;transition:max-height .9s ease,opacity .6s;opacity:0;width:min(320px,90%);margin:0 auto;background:#FFF9EE;border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;color:#2B211B}
+.letter.open{max-height:420px;opacity:1}
+.letter div{padding:18px 18px 20px;font-size:15px;line-height:1.5}
+.letter b{display:block;font:italic 600 24px/1.1 "Cormorant Garamond",serif;color:#7A2E2A;margin-bottom:8px}
+.letter a{display:inline-flex;margin-top:12px;min-height:46px;align-items:center;padding:0 20px;border-radius:23px;background:#7A2E2A;color:#fff;text-decoration:none;font-weight:700}
+.envhint{font-size:13px;color:var(--muted);margin:8px 0 0}
+</style>
+<section class="wrap" id="owlpost">
+  <div class="owlwrap">
+    <h2 class="rv">Совиная почта уже летит</h2>
+    <svg id="owl" viewBox="-60 0 320 190" aria-hidden="true">
+      <defs>
+        <radialGradient id="owB" cx="50%" cy="35%" r="65%"><stop offset="0" stop-color="#B98A55"/><stop offset=".7" stop-color="#8A5E34"/><stop offset="1" stop-color="#5E3D20"/></radialGradient>
+        <radialGradient id="owC" cx="50%" cy="30%" r="70%"><stop offset="0" stop-color="#F3E2C2"/><stop offset="1" stop-color="#D2B184"/></radialGradient>
+        <linearGradient id="owW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9A6C3D"/><stop offset="1" stop-color="#5A3A1E"/></linearGradient>
+        <radialGradient id="owF" cx="50%" cy="50%" r="55%"><stop offset="0" stop-color="#F6E9D2"/><stop offset=".75" stop-color="#E2C79E"/><stop offset="1" stop-color="#A9824F"/></radialGradient>
+        <radialGradient id="owE" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#FFD36B"/><stop offset=".6" stop-color="#E59A1F"/><stop offset="1" stop-color="#9A5A0E"/></radialGradient>
+      </defs>
+      <g class="wl"><g transform="translate(66 88)"><path d="M0 -6C-30 -32 -82 -36 -112 -14 Q-119.0 -3.2 -108 8 Q-110.9 17.4 -96 24 Q-96.5 31.8 -80 34 Q-79.0 40.1 -62 38 Q-60.4 42.2 -44 36 Q-41.5 39.2 -26 30 Q-23.3 32.3 -10 20 Q-7.8 23.5 0 10 Z" fill="url(#owW)" stroke="#3E2814" stroke-width="1.2"/><path d="M-4 0Q-54 -2 -108 8" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-48 6 -96 24" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-40 11 -80 34" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-31 13 -62 38" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-22 12 -44 36" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-13 9 -26 30" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-5 4 -10 20" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-30 -22 l-4 10" stroke="#4A2F16" stroke-width="2.4" opacity=".3" stroke-linecap="round"/><path d="M-44 -21 l-4 10" stroke="#4A2F16" stroke-width="2.4" opacity=".3" stroke-linecap="round"/><path d="M-58 -20 l-4 10" stroke="#4A2F16" stroke-width="2.4" opacity=".3" stroke-linecap="round"/><path d="M-72 -19 l-4 10" stroke="#4A2F16" stroke-width="2.4" opacity=".3" stroke-linecap="round"/><path d="M-86 -18 l-4 10" stroke="#4A2F16" stroke-width="2.4" opacity=".3" stroke-linecap="round"/><path d="M-8 -8Q-20 4 -32 -4Q-44 6 -56 -6Q-68 4 -80 -8" stroke="#D9BB8C" stroke-width="1.4" fill="none" opacity=".75"/><path d="M-6 4Q-18 16 -30 8Q-42 18 -54 8Q-64 16 -74 6" stroke="#D9BB8C" stroke-width="1.2" fill="none" opacity=".55"/><path d="M0 -6C-14 -18 -36 -22 -56 -18" stroke="#C9A06A" stroke-width="2" fill="none" opacity=".6"/></g></g>
+      <g class="wr"><g transform="translate(134 88) scale(-1 1)"><path d="M0 -6C-30 -32 -82 -36 -112 -14 Q-119.0 -3.2 -108 8 Q-110.9 17.4 -96 24 Q-96.5 31.8 -80 34 Q-79.0 40.1 -62 38 Q-60.4 42.2 -44 36 Q-41.5 39.2 -26 30 Q-23.3 32.3 -10 20 Q-7.8 23.5 0 10 Z" fill="url(#owW)" stroke="#3E2814" stroke-width="1.2"/><path d="M-4 0Q-54 -2 -108 8" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-48 6 -96 24" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-40 11 -80 34" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-31 13 -62 38" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-22 12 -44 36" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-13 9 -26 30" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-4 0Q-5 4 -10 20" stroke="#3E2814" stroke-width="1" fill="none" opacity=".45"/><path d="M-30 -22 l-4 10" stroke="#4A2F16" stroke-width="2.4" opacity=".3" stroke-linecap="round"/><path d="M-44 -21 l-4 10" stroke="#4A2F16" stroke-width="2.4" opacity=".3" stroke-linecap="round"/><path d="M-58 -20 l-4 10" stroke="#4A2F16" stroke-width="2.4" opacity=".3" stroke-linecap="round"/><path d="M-72 -19 l-4 10" stroke="#4A2F16" stroke-width="2.4" opacity=".3" stroke-linecap="round"/><path d="M-86 -18 l-4 10" stroke="#4A2F16" stroke-width="2.4" opacity=".3" stroke-linecap="round"/><path d="M-8 -8Q-20 4 -32 -4Q-44 6 -56 -6Q-68 4 -80 -8" stroke="#D9BB8C" stroke-width="1.4" fill="none" opacity=".75"/><path d="M-6 4Q-18 16 -30 8Q-42 18 -54 8Q-64 16 -74 6" stroke="#D9BB8C" stroke-width="1.2" fill="none" opacity=".55"/><path d="M0 -6C-14 -18 -36 -22 -56 -18" stroke="#C9A06A" stroke-width="2" fill="none" opacity=".6"/></g></g>
+      <path d="M100 30c-30 0-46 22-46 54 0 34 18 66 46 66s46-32 46-66c0-32-16-54-46-54z" fill="url(#owB)"/>
+      <path d="M100 82c-18 0-28 14-28 34 0 20 12 34 28 34s28-14 28-34c0-20-10-34-28-34z" fill="url(#owC)"/>
+      <g fill="none" stroke="#9A7445" stroke-width="1.5" stroke-linecap="round" opacity=".8">
+        <path d="M84 104q4 4 8 0M96 104q4 4 8 0M108 104q4 4 8 0M78 116q4 4 8 0M90 116q4 4 8 0M102 116q4 4 8 0M114 116q4 4 8 0M84 128q4 4 8 0M96 128q4 4 8 0M108 128q4 4 8 0M92 140q4 4 8 0M104 140q4 4 8 0"/></g>
+      <path d="M62 44l-6-26 22 16zM138 44l6-26-22 16z" fill="#6E4826"/>
+      <path d="M58 22l8 14M142 22l-8 14" stroke="#4A2F16" stroke-width="2" stroke-linecap="round"/>
+      <path d="M100 40c-14 0-30 6-36 20-4 12 2 26 14 30 10 3 18-2 22-8 4 6 12 11 22 8 12-4 18-18 14-30-6-14-22-20-36-20z" fill="url(#owF)"/>
+      <path d="M100 46v34" stroke="#C9A877" stroke-width="1.2" opacity=".7"/>
+      <circle cx="80" cy="64" r="15" fill="#3A2410" opacity=".25"/><circle cx="120" cy="64" r="15" fill="#3A2410" opacity=".25"/>
+      <circle cx="80" cy="63" r="12" fill="url(#owE)"/><circle cx="120" cy="63" r="12" fill="url(#owE)"/>
+      <g class="eye"><circle cx="80" cy="63" r="6.5" fill="#140A04"/><circle cx="120" cy="63" r="6.5" fill="#140A04"/></g>
+      <circle cx="83" cy="60" r="2.4" fill="#fff"/><circle cx="123" cy="60" r="2.4" fill="#fff"/>
+      <path d="M94 74l6 14 6-14c-3-2-9-2-12 0z" fill="#3E2A16"/><path d="M96 75l4 9 4-9" fill="#6B4A2A"/>
+      <g fill="#5A3A1E" opacity=".55"><path d="M70 50l4 3M78 46l3 4M122 46l-3 4M130 50l-4 3"/></g>
+      <g stroke="#C8962E" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M88 150v12m0 0l-6 5m6-5l6 5M112 150v12m0 0l-6 5m6-5l6 5"/></g>
+    </svg>
+    <button class="env" id="env" type="button" aria-label="Открыть письмо-приглашение">
+      <svg viewBox="0 0 320 190"><rect x="2" y="6" width="316" height="180" rx="10" fill="#F2E3C6" stroke="#C9A06A" stroke-width="2"/>
+      <path d="M4 180l130-86M316 180L186 94" stroke="#D8C29B" stroke-width="2" fill="none"/>
+      <path class="flap" d="M4 8l156 104L316 8z" fill="#EAD7B2" stroke="#C9A06A" stroke-width="2"/>
+      <circle cx="160" cy="108" r="22" fill="#7A2E2A"/><circle cx="160" cy="108" r="16" fill="none" stroke="#B5453C" stroke-width="2"/>
+      <text x="160" y="113" text-anchor="middle" fill="#F6EEDF" font-family="Cormorant Garamond, Georgia, serif" font-weight="700" font-size="13" letter-spacing="1">TEPLO</text></svg>
+    </button>
+    <div class="letter" id="letter"><div><b>Дорогой гость!</b>Приглашаем вас в замок TEPLO встретить 2027 год тёплым кругом: закат на крыше, праздничный стол, сливочное пиво, кино и немного настоящей магии.<br>31 декабря · сбор с 17:00 · Убуд.<br><a href="https://t.me/Hanryy1" target="_blank" rel="noopener">✉️ Принять приглашение</a></div></div>
+    <p class="envhint" id="envhint">Нажмите на сургучную печать, чтобы открыть письмо</p>
+  </div>
+</section>
+<section class="wrap rv" id="ticket">
+  <div class="ticket">
+    <div>
+      <h2>Билет в замок</h2>
+      <p>Входит: праздничный стол, сливочное пиво, живая музыка, кинозал, практики и вся программа вечера. Мест всего 25: хотим сохранить тёплую атмосферу.</p>
+      <p>Нажмите кнопку, напишите Ивану в Telegram и внесите оплату. Мы добавим вас в новогодний чат, где обсудим меню и детали.</p>
+      <a class="buy" href="https://t.me/Hanryy1" target="_blank" rel="noopener">🎟 Купить билет</a>
+    </div>
+    <div class="price">$77<small>с человека</small></div>
+  </div>
+</section>
+<style>
+#edbar{position:fixed;right:14px;bottom:14px;z-index:60;display:none;gap:8px;align-items:center}
+#edbar button{min-height:44px;padding:0 16px;border-radius:22px;border:0;background:#7A2E2A;color:#fff;font:600 14px Manrope;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
+#edstat{background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:14px;padding:6px 10px;font-size:13px;display:none}
+.editing [data-k]{outline:1px dashed var(--gold);outline-offset:3px;border-radius:4px;cursor:text}
+.editing [data-k]:focus{outline:2px solid var(--gold);background:rgba(225,180,94,.1)}
+.ptools{display:none;position:absolute;top:8px;right:8px;gap:6px;z-index:3}
+.editing .ptools{display:flex}
+.ptools button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,14,10,.75);color:#fff;font-size:18px;cursor:pointer}
+.editing figure.ph figcaption{outline:1px dashed #E1B45E;cursor:text}
+.editing figure.ph img{touch-action:none;cursor:grab}
+.editing figure.ph::after{content:'Двигайте фото пальцем';position:absolute;left:10px;top:12px;background:rgba(20,14,10,.7);color:#fff;font:500 12px Manrope;padding:4px 8px;border-radius:10px;pointer-events:none}
+figure.ph img{transition:transform .15s}
+</style>
+<div id="edbar"><span id="edstat"></span><button id="edbtn" type="button">✏️ Редактировать</button></div>
+<input id="edfile" type="file" accept="image/*" hidden>
+<footer class="wrap">TEPLO · Убуд, Бали · Встречаем 2027 вместе ✨</footer>
+
+<script>
+{
+  const root=document.documentElement, btn=document.getElementById('theme');
+  const set=t=>{root.dataset.theme=t;btn.textContent=t==='dark'?'Светлая тема':'Ночная тема'};
+  let saved='light';
+  try{saved=localStorage.getItem('teplo-ny-theme')||'light'}catch(e){}
+  set(saved);
+  btn.addEventListener('click',()=>{const t=root.dataset.theme==='dark'?'light':'dark';set(t);try{localStorage.setItem('teplo-ny-theme',t)}catch(e){}});
+
+  const items=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+    items.forEach(el=>io.observe(el));
+  } else items.forEach(el=>el.classList.add('on'));
+
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cv=document.getElementById('fx'), cx=cv.getContext('2d');
+  let W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,2),P=[],run=false;
+  const size=()=>{W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)};
+  size(); addEventListener('resize',size);
+  const cols=['#FFE7A6','#E1B45E','#FFF6DC','#F2C98A'];
+  const add=(x,y,n,spd)=>{if(reduce)return;for(let i=0;i<n&&P.length<260;i++){const a=Math.random()*Math.PI*2,v=Math.random()*spd;P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-0.4,l:1,s:.6+Math.random()*1.6,c:cols[i%4],st:Math.random()<.3})}if(!run){run=true;requestAnimationFrame(tick)}};
+  const star=(x,y,r)=>{cx.beginPath();for(let i=0;i<8;i++){const rr=i%2?r*.35:r,a=i*Math.PI/4;cx.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr)}cx.closePath();cx.fill()};
+  function tick(){
+    cx.clearRect(0,0,W,H);
+    for(let i=P.length-1;i>=0;i--){const p=P[i];p.x+=p.vx;p.y+=p.vy;p.vy+=0.012;p.l-=0.022;
+      if(p.l<=0){P.splice(i,1);continue}
+      cx.globalAlpha=p.l;cx.fillStyle=p.c;
+      if(p.st)star(p.x,p.y,p.s*2.2);else{cx.beginPath();cx.arc(p.x,p.y,p.s,0,7);cx.fill()}}
+    cx.globalAlpha=1;
+    if(P.length)requestAnimationFrame(tick);else run=false;
+  }
+  let last=0;
+  addEventListener('pointermove',e=>{const t=performance.now();if(t-last>16){last=t;add(e.clientX,e.clientY,3,1.4)}},{passive:true});
+  addEventListener('pointerdown',e=>add(e.clientX,e.clientY,28,3.2),{passive:true});
+  let sy=scrollY;
+  addEventListener('scroll',()=>{const d=Math.abs(scrollY-sy);sy=scrollY;if(d>4)add(Math.random()*W,Math.random()*H*.8,Math.min(6,Math.ceil(d/12)),1.6)},{passive:true});
+  if(!reduce)setInterval(()=>{if(document.hidden)return;add(Math.random()*W,-4,1,.6)},420);
+
+  /* ---- обратный отсчёт ---- */
+  {const T=Date.UTC(2026,11,31,9,0,0),el=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0');
+   const tick=()=>{let ms=T-Date.now();if(ms<=0){document.getElementById('cdg').innerHTML='<div style="grid-column:1/-1"><b>✨</b><span>Магия уже началась</span></div>';return false}
+     const sec=Math.floor(ms/1000);el('cdd').textContent=Math.floor(sec/86400);el('cdh').textContent=pad(Math.floor(sec%86400/3600));el('cdm').textContent=pad(Math.floor(sec%3600/60));el('cds').textContent=pad(sec%60);return true};
+   if(tick()){const iv=setInterval(()=>{if(!tick())clearInterval(iv)},1000)}}
+  /* ---- счётчики в цифрах ---- */
+  {const bs=document.querySelectorAll('.nt b[data-n]');const run=b=>{const n=+b.dataset.n,suf=b.dataset.s||'';if(reduce||n===0){b.textContent=n+suf;return}const t0=performance.now();
+     const st=t=>{const k=Math.min(1,(t-t0)/1300),e=1-Math.pow(1-k,3);b.textContent=Math.round(n*e)+suf;if(k<1)requestAnimationFrame(st);else{const r=b.getBoundingClientRect();add(r.left+r.width/2,r.top+r.height/2,10,1.6)}};requestAnimationFrame(st)};
+   if('IntersectionObserver' in window){const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);io2.unobserve(e.target)}}),{threshold:.6});bs.forEach(b=>io2.observe(b))}else bs.forEach(run);
+   document.querySelectorAll('.nt').forEach(t=>t.addEventListener('pointerdown',e=>add(e.clientX,e.clientY,14,2)))}
+  /* ---- хрустальный шар ---- */
+  {const P=["В 2027 вы встретите своего человека — того, с кем легко молчать и интересно говорить", "Этот год наконец принесёт то счастье, которое вы так давно заслужили", "Вы отправитесь в путешествие мечты, и оно изменит больше, чем вы ожидаете", "Вы найдёте своё место силы и почувствуете себя дома", "Дело, которое вы откладывали, выстрелит — пора начинать", "Деньги придут через то, что вы любите делать", "Вы перестанете оправдываться и начнёте жить так, как хочется именно вам", "Рядом окажутся люди, с которыми можно быть собой без масок", "Вы отпустите то, что давно тянуло назад, и станет удивительно легко", "Ваше тело скажет вам спасибо: этот год про силу и здоровье", "Одно спонтанное «да» откроет новую главу вашей жизни", "Вы переедете туда, где сердце наконец успокоится", "Старая мечта неожиданно станет реальным планом с датами", "Вы снова влюбитесь — в человека, в дело или в саму жизнь", "Этот год вернёт вам вдохновение и желание творить", "Вы научитесь говорить «нет» — и жизнь освободит место для главного", "Важный разговор, которого вы боитесь, всё изменит к лучшему", "Вы встретите наставника или друга, который поверит в вас сильнее, чем вы сами", "Ваш дом наполнится теплом, смехом и вкусной едой", "Страх, который мешал вам годами, в 2027 потеряет над вами власть", "Вы окажетесь в нужном месте в нужное время — доверьтесь пути", "Одна встреча этой зимой станет началом чего-то большого", "Вы почувствуете, что живёте свою жизнь, а не чужую", "Ваша доброта вернётся к вам в самый неожиданный момент", "В 2027 вы станете для кого-то настоящим волшебником"];
+   const ball=document.getElementById('ball'),pr=document.getElementById('pred'),bt=document.getElementById('askb');let last=-1,busy2=false;
+   const ask=()=>{if(busy2)return;busy2=true;ball.classList.add('go');pr.classList.add('hide');const r=ball.getBoundingClientRect();add(r.left+r.width/2,r.top+r.height*.45,36,3);
+     setTimeout(()=>{let i;do{i=Math.floor(Math.random()*P.length)}while(i===last&&P.length>1);last=i;pr.textContent=P[i]+' ✨';pr.classList.remove('hide');ball.classList.remove('go');bt.textContent='🔮 Ещё предсказание';busy2=false},reduce?50:1300)};
+   ball.addEventListener('click',ask);bt.addEventListener('click',ask);ball.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();ask()}})}
+
+  /* ---- полка зелий ---- */
+  {const pd=document.getElementById('potd');document.querySelectorAll('.pot').forEach(b=>b.addEventListener('click',()=>{
+     document.querySelectorAll('.pot.on').forEach(x=>x!==b&&x.classList.remove('on'));b.classList.remove('on');void b.offsetWidth;b.classList.add('on');
+     pd.textContent=b.dataset.n+': '+b.dataset.d;const r=b.getBoundingClientRect();add(r.left+r.width/2,r.top+r.height*.35,18,2.2)}))}
+  /* ---- совиная почта ---- */
+  {const ow=document.getElementById('owl'),env=document.getElementById('env'),lt=document.getElementById('letter'),hint=document.getElementById('envhint');
+   const land=()=>{ow.classList.add('in');setTimeout(()=>ow.classList.add('sit'),1700)};
+   if(reduce||!('IntersectionObserver' in window))land();else{const io3=new IntersectionObserver(es=>{if(es[0].isIntersecting){land();io3.disconnect()}},{threshold:.25});io3.observe(document.getElementById('owlpost'))}
+   env.addEventListener('click',()=>{const o=!env.classList.contains('open');env.classList.toggle('open',o);lt.classList.toggle('open',o);hint.textContent=o?'':'Нажмите на сургучную печать, чтобы открыть письмо';
+     if(o){const r=env.getBoundingClientRect();add(r.left+r.width/2,r.top+r.height*.55,40,3.2)}})}
+
+  /* ---- интерактивный стол ---- */
+  {const fe=document.getElementById('feast'),tip=document.getElementById('ftip');if(fe){const tb=tip.querySelector('b'),ts=tip.querySelector('span');
+   const pick=g=>{fe.querySelectorAll('.ti.on').forEach(x=>x.classList.remove('on'));void g.getBBox;g.classList.add('on');fe.classList.add('sel');tb.textContent=g.dataset.n;ts.textContent=g.dataset.d;
+     const r=g.getBoundingClientRect();add(r.left+r.width/2,r.top+r.height/2,16,2)};
+   fe.querySelectorAll('.ti').forEach(g=>{g.addEventListener('click',()=>pick(g));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(g)}})})}}
+  /* ---- волшебный след при прокрутке ---- */
+  const sv=document.getElementById('trail'),os=document.getElementById('orbs'),tp=document.getElementById('tpath'),tt=document.getElementById('ttail'),orb=document.getElementById('orb'),tg=document.getElementById('tg');
+  let LEN=0,samp=[],marks=[],cur=0,goal=0,moving=false,endFired=false,buyEl=document.querySelector('.buy');const TAIL=140;
+  function build(){
+    const H=document.documentElement.scrollHeight,Wd=document.documentElement.clientWidth;
+    [sv,os].forEach(e=>{e.setAttribute('height',H);e.style.height=H+'px';e.setAttribute('viewBox','0 0 '+Wd+' '+H)});
+    const abs=el=>{const r=el.getBoundingClientRect();return{t:r.top+scrollY,b:r.bottom+scrollY,x:r.left+r.width/2,y:r.top+scrollY+r.height/2}};
+    const hero=document.querySelector('.hero'),hb=hero?abs(hero).b:0;
+    const cr=(Wd+Math.min(Wd,1040))/2-18,cl=Wd-cr,XR=Math.min(Wd-7,cr+9),XL=Math.max(7,cl-9),A=Wd<700?2:3.5;
+    const yr=document.querySelector('.hero .yr');const st=yr?abs(yr):{x:XR,y:hb-200};
+    const y1=buyEl?abs(buyEl).t+8:document.documentElement.scrollHeight-60;
+    const secs=[...document.querySelectorAll('body > section')];marks=[];
+    let side=XR,d='M'+st.x.toFixed(1)+' '+(st.y+14).toFixed(1),py=st.y+14;
+    const run=(x,ya,yb)=>{for(let y=ya+20;y<yb;y+=20)d+=' L'+(x+A*Math.sin(y/80)).toFixed(1)+' '+y.toFixed(1);d+=' L'+(x+A*Math.sin(yb/80)).toFixed(1)+' '+yb.toFixed(1)};
+    /* из «2027» мягко уходим к правому краю и вниз из шапки */
+    const hy=hb+10;d+=' C'+st.x.toFixed(1)+' '+(py+60).toFixed(1)+' '+XR.toFixed(1)+' '+(hy-80).toFixed(1)+' '+XR.toFixed(1)+' '+hy.toFixed(1);py=hy;
+    for(let i=1;i<secs.length;i++){
+      const prev=abs(secs[i-1]),first=secs[i].firstElementChild,ft=first?abs(first).t:abs(secs[i]).t;
+      const g0=Math.max(prev.b-6,py+10),g1=ft-6;if(g1>y1)break;
+      marks.push(g0);
+      if(g1-g0<26){continue}
+      run(side,py,g0);const nx=side===XR?XL:XR,mid=(g0+g1)/2;
+      d+=' C'+side.toFixed(1)+' '+mid.toFixed(1)+' '+nx.toFixed(1)+' '+mid.toFixed(1)+' '+nx.toFixed(1)+' '+g1.toFixed(1);side=nx;py=g1;
+    }
+    if(buyEl){const r=buyEl.getBoundingClientRect(),ex=side===XR?r.right+scrollX-10:r.left+scrollX+10,ey=r.top+scrollY+8;
+      run(side,py,ey-40);d+=' C'+side.toFixed(1)+' '+(ey-10).toFixed(1)+' '+((side+ex)/2).toFixed(1)+' '+(ey-4).toFixed(1)+' '+ex.toFixed(1)+' '+ey.toFixed(1)}
+    else run(side,py,y1);
+    tp.setAttribute('d',d);tt.setAttribute('d',d);LEN=tp.getTotalLength();
+    tp.style.strokeDasharray=LEN;tt.style.strokeDasharray=TAIL+' '+(LEN+TAIL);
+    samp=[];for(let i=0;i<=600;i++){const l=LEN*i/600;samp.push([l,tp.getPointAtLength(l).y])}
+    target();cur=goal;draw(true);
+  }
+  function lenAt(y){if(!samp.length)return 0;if(y<=samp[0][1])return 0;for(let i=1;i<samp.length;i++)if(samp[i][1]>=y){const [l0,y0]=samp[i-1],[l1,y1]=samp[i];return l0+(l1-l0)*((y-y0)/((y1-y0)||1))}return LEN}
+  function target(){const atEnd=scrollY+innerHeight>=document.documentElement.scrollHeight-4;goal=atEnd?LEN:lenAt(scrollY+innerHeight*.6)}
+  let lastMark=-1;
+  function draw(quiet){
+    tp.style.strokeDashoffset=LEN-cur;tt.style.strokeDashoffset=-(cur-TAIL);
+    const p=tp.getPointAtLength(cur),q=tp.getPointAtLength(Math.max(0,cur-TAIL));
+    tg.setAttribute('x1',q.x);tg.setAttribute('y1',q.y);tg.setAttribute('x2',p.x);tg.setAttribute('y2',p.y);
+    orb.setAttribute('transform','translate('+p.x.toFixed(1)+' '+p.y.toFixed(1)+')');
+    const vx=p.x,vy=p.y-scrollY;let mi=-1;marks.forEach((y,i)=>{if(p.y>=y)mi=i});
+    if(!quiet&&mi>lastMark&&!reduce)add(vx,vy,16,2.2);lastMark=mi;
+    if(cur>=LEN-2&&!endFired){endFired=true;if(!quiet&&!reduce){add(vx,vy,70,4.2);setTimeout(()=>add(vx,vy,40,2.6),180);setTimeout(()=>add(vx,vy,30,5),380)}buyEl&&buyEl.animate&&buyEl.animate([{transform:'scale(1)'},{transform:'scale(1.12)'},{transform:'scale(1)'}],{duration:500,easing:'ease-out'});buyEl&&buyEl.classList.add('lit')}
+    if(cur<LEN-60&&endFired){endFired=false;buyEl&&buyEl.classList.remove('lit')}
+    return {vx,vy};
+  }
+  function loop(){const dl=goal-cur;if(Math.abs(dl)<.4){cur=goal;draw();moving=false;return}
+    cur+=dl*.06;const v=draw();if(!reduce&&Math.random()<.35)add(v.vx,v.vy,1,.5);requestAnimationFrame(loop)}
+  const kick=()=>{target();if(reduce){cur=goal;draw(true);return}if(!moving){moving=true;requestAnimationFrame(loop)}};
+  addEventListener('scroll',kick,{passive:true});addEventListener('resize',()=>build());
+  document.querySelectorAll('img').forEach(i=>i.addEventListener('load',()=>build()));
+  if('ResizeObserver' in window){let rt;const ro=new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(build,150)});ro.observe(document.body)}
+  build();setTimeout(build,800);
+
+}
+</script>
+<script>
+{
+const SEL='.lead,.chip,.tap,.fact b,.fact span,section h2,.sub,.tl .t,.tl h3,.tl p,.course h3,.dish b,.dish p,.note,.cinema h2,.cinema p,.reel span,.morning h2,.steps b,.steps p,.box h3,.box li,.ticket h2,.ticket p,footer';
+const els=[...document.querySelectorAll(SEL)].filter(e=>!e.querySelector('*')||e.matches('footer'));
+const hsh=t=>{let h=5381;for(let i=0;i<t.length;i++)h=((h<<5)+h+t.charCodeAt(i))|0;return (h>>>0).toString(36)};
+const defs={},seen={};
+els.forEach(e=>{let k='h'+hsh(e.tagName+'|'+e.textContent.trim());seen[k]=(seen[k]||0)+1;if(seen[k]>1)k+='_'+seen[k];e.dataset.k=k;defs[k]=e.textContent});
+const figs=[...document.querySelectorAll('figure.ph')];
+let pn=0;figs.forEach(f=>{if(!f.dataset.p)f.dataset.p='p'+(pn++);const t=document.createElement('div');t.className='ptools';
+  t.innerHTML='<button type="button" data-a="out" aria-label="Отдалить">−</button><button type="button" data-a="in" aria-label="Приблизить">+</button><button type="button" data-a="reset" aria-label="Сбросить кадр">⟲</button><button type="button" data-a="rep" aria-label="Заменить фото">🔄</button>';f.appendChild(t)});
+let data={texts:{},photos:{}},loaded=false,editing=false,busy=false,again=false,db=null,ref=null,assets=null;
+const num=(v,d,a,b)=>typeof v==='number'&&isFinite(v)?Math.min(b,Math.max(a,v)):d;
+function frame(img,p){const x=num(p.x,50,0,100),y=num(p.y,50,0,100),z=num(p.z,1,1,3);img.style.objectPosition=x+'% '+y+'%';img.style.transformOrigin=x+'% '+y+'%';img.style.transform=z>1?'scale('+z+')':''}
+const okSrc=v=>typeof v==='string'&&(v.startsWith('img/')||v.startsWith('/_blob/'));
+const stat=document.getElementById('edstat'),btn=document.getElementById('edbtn'),bar=document.getElementById('edbar'),file=document.getElementById('edfile');
+const say=t=>{stat.textContent=t;stat.style.display=t?'inline-block':'none'};
+function apply(){
+  els.forEach(e=>{if(document.activeElement===e)return;const v=data.texts[e.dataset.k];const t=typeof v==='string'?v:defs[e.dataset.k];if(e.textContent!==t)e.textContent=t});
+  figs.forEach(f=>{const p=data.photos[f.dataset.p];if(!p)return;const img=f.querySelector('img'),c=f.querySelector('figcaption');
+    if(okSrc(p.src))img.src=p.src;if(typeof p.cap==='string'&&c&&document.activeElement!==c)c.textContent=p.cap;if(typeof p.alt==='string')img.alt=p.alt;frame(img,p)});
+}
+async function save(){
+  if(!ref||!loaded)return; if(busy){again=true;return} busy=true;say('Сохраняю…');
+  try{await ref.set(data);say('Сохранено ✓')}catch(e){say('Не сохранилось, попробуйте ещё раз')}
+  busy=false;if(again){again=false;save()}
+}
+const cur=f=>{const img=f.querySelector('img'),c=f.querySelector('figcaption'),o=data.photos[f.dataset.p]||{};return{src:img.getAttribute('src'),cap:c?c.textContent:'',alt:img.alt,x:num(o.x,50,0,100),y:num(o.y,50,0,100),z:num(o.z,1,1,3)}};
+function setFig(f,p){data.photos[f.dataset.p]=p}
+function swap(a,b){const pa=cur(a),pb=cur(b);setFig(a,pb);setFig(b,pa);apply();save()}
+
+let drag=null;
+document.addEventListener('pointerdown',e=>{if(!editing)return;const img=e.target.closest('figure.ph img');if(!img)return;const f=img.closest('figure');
+  e.preventDefault();drag={f,img,sx:e.clientX,sy:e.clientY,p:cur(f),w:f.clientWidth,h:f.clientHeight};img.setPointerCapture&&img.setPointerCapture(e.pointerId)});
+document.addEventListener('pointermove',e=>{if(!drag)return;const d=drag,k=1/d.p.z;
+  const nx=Math.min(100,Math.max(0,d.p.x-(e.clientX-d.sx)/d.w*100*k*1.4)),ny=Math.min(100,Math.max(0,d.p.y-(e.clientY-d.sy)/d.h*100*k*1.4));
+  const p=Object.assign({},d.p,{x:Math.round(nx),y:Math.round(ny)});setFig(d.f,p);frame(d.img,p)});
+const endDrag=()=>{if(!drag)return;drag=null;save()};
+document.addEventListener('pointerup',endDrag);document.addEventListener('pointercancel',endDrag);
+let target=null;
+document.addEventListener('click',e=>{const b=e.target.closest('.ptools button');if(!b||!editing)return;e.preventDefault();
+  const f=b.closest('figure');
+  const p=cur(f);
+  if(b.dataset.a==='in'||b.dataset.a==='out'){p.z=Math.round(Math.min(3,Math.max(1,p.z+(b.dataset.a==='in'?.15:-.15)))*100)/100;setFig(f,p);frame(f.querySelector('img'),p);save()}
+  else if(b.dataset.a==='reset'){p.x=50;p.y=50;p.z=1;setFig(f,p);frame(f.querySelector('img'),p);save()}
+  else if(b.dataset.a==='rep'){if(!assets){say('Загрузка фото недоступна');return}target=f;file.click()}});
+file.addEventListener('change',async()=>{const fl=file.files[0];file.value='';if(!fl||!target)return;say('Загружаю фото…');
+  try{const r=await assets.upload(fl);const p=cur(target);p.src='/_blob/'+r.id;setFig(target,p);apply();save()}catch(e){say(e&&e.message?e.message:'Фото не загрузилось')}});
+function setEdit(on){editing=on;document.body.classList.toggle('editing',on);btn.textContent=on?'✓ Готово':'✏️ Редактировать';
+  const ce=on?'true':'false';els.forEach(e=>e.contentEditable=ce);figs.forEach(f=>{const c=f.querySelector('figcaption');if(c)c.contentEditable=ce});if(!on)say('')}
+btn.addEventListener('click',()=>{if(!loaded)return;setEdit(!editing)});
+document.addEventListener('focusout',e=>{if(!editing)return;const t=e.target;
+  if(t.dataset&&t.dataset.k){const v=t.textContent.slice(0,2000);if(data.texts[t.dataset.k]!==v){data.texts[t.dataset.k]=v;save()}}
+  else if(t.tagName==='FIGCAPTION'){const f=t.closest('figure');const p=cur(f);p.cap=t.textContent.slice(0,300);setFig(f,p);save()}});
+document.addEventListener('keydown',e=>{if(editing&&e.key==='Enter'&&e.target.isContentEditable){e.preventDefault();e.target.blur()}});
+(async()=>{
+  try{db=await window.claude?.use?.('db')}catch(e){db=null}
+  if(!db)return;
+  ref=db.doc('page/content');
+  ref.onSnapshot(s=>{if(s.metadata&&s.metadata.fromCache&&!s.exists)return;loaded=true;
+    if(s.exists){const d=s.data()||{};const tx={};Object.keys(d.texts||{}).forEach(k=>{if(k in defs&&typeof d.texts[k]==='string')tx[k]=d.texts[k]});data={texts:tx,photos:Object.assign({},d.photos||{})}}apply()},()=>{});
+  let own=false;try{const u=await window.claude.use('user');own=(await u?.isOwner())??false}catch(e){}
+  if(own){bar.style.display='flex';try{assets=await window.claude.use('assets')}catch(e){assets=null}}
+})();
+}
+</script>
+</body>
+</html>
