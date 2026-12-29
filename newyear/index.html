@@ -98,7 +98,7 @@ body > header,body > section,body > footer{position:relative;z-index:1}
         <h1>Новый год<br>в замке <em>TEPLO</em></h1>
         <p class="lead">31 декабря наша вилла в Убуде превращается в волшебный замок. Встречаем 2027 тёплым кругом, в духе мира Гарри Поттера: новый сезон уже вышел, а рождественская магия с нами.</p>
         <div class="chips"><span class="chip">31.12 · сбор с 17:00</span><span class="chip">Убуд, Бали</span><span class="chip">25 мест</span><span class="chip">$77</span></div>
-        <p class="tap">✦ Проведите пальцем по экрану — здесь всё искрится</p>
+        <p class="tap">✦ Коснитесь экрана или проведите пальцем: здесь всё искрится</p>
       </div>
       <svg class="art" viewBox="0 0 440 420" role="img" aria-label="Вилла-замок с флагами TEPLO, пальмы, летящие свечи и волшебник с палочкой, который рисует искрами 2027">
         <defs>
@@ -426,7 +426,7 @@ section.block h2{font-size:clamp(32px,5vw,46px);margin-bottom:6px}
   <div class="cinema">
     <h2>🎬 Кинозал замка</h2>
     <p>Гасим свет, включаем проектор и всей компанией смотрим первые серии нового «Гарри Поттера». Кто захочет продолжить, включим любимые старые фильмы.</p>
-    <figure class="ph" style="aspect-ratio:16/10;margin:18px 0 0"><img style="object-position:71% 60%;transform-origin:71% 60%" src="img/table3.jpg" alt="Фильм на большом экране проектора в тёмной комнате" loading="lazy"><figcaption>Так выглядит наш общий стол</figcaption></figure>
+    <figure class="ph" style="aspect-ratio:16/10;margin:18px 0 0"><img style="object-position:71% 60%;transform-origin:71% 60%" src="img/table3.jpg" alt="Фильм на большом экране проектора в тёмной комнате" loading="lazy"><figcaption>Кинопоказ у проектора</figcaption></figure>
     <div class="reel"><span>Новый сезон</span><span>Классика по желанию</span><span>Сливочное пиво в руке</span></div>
   </div>
 </section>
@@ -662,6 +662,7 @@ figure.ph img{transition:transform .15s}
   let last=0;
   addEventListener('pointermove',e=>{const t=performance.now();if(t-last>16){last=t;add(e.clientX,e.clientY,3,1.4)}},{passive:true});
   addEventListener('pointerdown',e=>add(e.clientX,e.clientY,28,3.2),{passive:true});
+  addEventListener('touchmove',e=>{const t=performance.now(),p=e.touches[0];if(p&&t-last>16){last=t;add(p.clientX,p.clientY,4,1.6)}},{passive:true});
   let sy=scrollY;
   addEventListener('scroll',()=>{const d=Math.abs(scrollY-sy);sy=scrollY;if(d>4)add(Math.random()*W,Math.random()*H*.8,Math.min(6,Math.ceil(d/12)),1.6)},{passive:true});
   if(!reduce)setInterval(()=>{if(document.hidden)return;add(Math.random()*W,-4,1,.6)},420);
